@@ -1,0 +1,501 @@
+id,seller,brand,category,title,details,price,normalized,group_id,confidence
+L-001,Gupta Electronics,Auralis,Audio,Auralis Buds 4 Wireless Earbuds | Original | Sealed Pack,Lavender,1859,4 buds earbuds lavender wireless,G-001,1.0
+L-002,ShopRite Online,Lumio,Electronics,SmartBulb WiFi LED Bulb (12 Watt) | 100% Genuine,,1539,12w bulb led smartbulb wifi,G-046,1.0
+L-003,DealsHub,Nexa,Mobiles,5G Smartphone Nexa P8 - 8GB 256GB | Midnight Black | Original | Sealed Pack,,18529,256gb 5g 8gb black p8 smartphone,G-053,1.0
+L-004,Gupta Electronics,Nexa,Mobiles,"Nexa P8 5G Smartphone (Black, 8gb + 256gb) Certified Renewed",,12929,256gb 5g 8gb black p8 refurbished smartphone,G-054,1.0
+L-005,QuickShip,Clickr,Electronics,Wireless Mouse Clickr M300 - Grey (Latest 2026 Model),,1369,grey m300 mouse wireless,G-016,1.0
+L-006,Gupta Electronics,Zentro,Mobiles,ZENTRO Z5 Graphite 6gb + 128gb Smartphoen,,19659,128gb 6gb graphite smartphone z5,G-151,1.0
+L-007,QuickShip,Nexa,Mobiles,Nexa Note 11 Pro 5G Smartphone,6GB/128GB; Black,30379,11 128gb 5g 6gb black note pro smartphone,G-055,1.0
+L-008,DealsHub,Nexa,Mobiles,5G Smartphoen Nexa Note 11 - 8GB/256GB | Silver | Original | Sealed Pack,,21559,11 256gb 5g 8gb note silver smartphone,G-056,1.0
+L-009,Ankur Retail,Nexa,Mobiles,"Nexa Note 11 Pro Silver 8GB RAM, 256GB Storage 5G Smartphone",,29349,11 256gb 5g 8gb note pro silver smartphone,G-057,1.0
+L-010,DealsHub,Kairo,Wearables,Kairo Band 5 Fitness Band,Pink,3489,5 band band fitness pink,G-027,1.0
+L-011,QuickShip,Auralis,Audio,AURALIS Buds 3 Wireless Earbuds | 100% Genuine,Black,2169,3 black buds earbuds wireless,G-002,1.0
+L-012,PrimeStore,Volta,Electronics,Volta PowerGo Slim 20000mAh Black Power Bank,,1819,20000mah bank black power powergo slim,G-140,1.0
+L-013,ShopRite Online,Trekline,Bags,"Trekline Voyager 45 Laptop Backpack - asli product, sealed",Olive,1799,45 backpack laptop olive voyager,G-110,1.0
+L-014,ValueMart,Clickr,Electronics,CLICKR M300 Wireless Mouse (Black),,1529,black m300 mouse wireless,G-017,1.0
+L-015,UrbanKart,Trekline,Footwear,Running Shoes for Men Treklinea Runner 4 - Size UK 10 | Grey with 1 Year Warranty,,2519,10 4 for grey men runner running shoe uk,G-116,1.0
+L-016,Sri Sai Traders,Shieldz,Mobile Accessories,Silicone Case Compatible with Nexa P7,Transparent shockproof cover.,249,case compatible cover. nexa p7 shockproof silicone transparent with,G-100,1.0
+L-017,Sri Sai Traders,Trekline,Bags,Trekline Voyager 45 Laptop Backpack (Black) | 100% Genuine,,1839,45 backpack black laptop voyager,G-111,1.0
+L-018,UrbanKart,Trekline,Footwear,Runner 4 Running Shoe for Men [Bill + Warranty],Size UK 8; Grey,2479,4 8 for grey men runner running shoe uk,G-117,1.0
+L-019,QuickShip,Zentro,Mobiles,Smartphone ZENTRO Z6 - 6GB/128GB | Sky Blue ✅ Fast Delivery,,18969,128gb 6gb blue smartphone z6,G-152,1.0
+L-020,Gupta Electronics,Trekline,Footwear,Trekline Runner 5 Running Shoes for Men - Best Price,Grey; Size UK 10,2329,10 5 for grey men runner running shoe uk,G-118,
+L-021,ValueMart,Auralis,Audio,Bass 700 Bluetooth Headphones,Black,2069,700 bass black bluetooth headphones,G-003,
+L-022,UrbanKart,Zentro,Mobiles,Smartphone ZENTRO Z5s - Graphite | 4gb + 64gb [Bill + Warranty],,16229,4gb 64gb graphite smartphone z5s,G-153,1.0
+L-023,StepUp Footwear,Nexa,Mobiles,"Nexa P7 Pro 6GB RAM, 128GB Storage Silver 5G Smartphone with 1 Year Warranty",,28009,128gb 5g 6gb p7 pro silver smartphone,G-058,1.0
+L-024,UrbanKart,Zentro,Mobiles,ZENTRO Z6 Smartphone,6GB/128GB; Graphite,21599,128gb 6gb graphite smartphone z6,G-154,1.0
+L-025,ShopRite Online,Nexa,Mobiles,5G Smartphone Nexa P7 Pro - Black | 8gb + 256gb | 100% Genuine,,25519,256gb 5g 8gb black p7 pro smartphone,G-059,1.0
+L-026,Sri Sai Traders,Nexa,Mobiles,5G Smartphoen Nexa P7 Pro - 6GB 128GB | Silver,,25389,128gb 5g 6gb p7 pro silver smartphone,G-058,1.0
+L-027,Gupta Electronics,Volta,Electronics,"VOLTA PowerGo Slim Power Bank (10000 mAh, White) with 1 Year Warranty",,1369,10000mah bank power powergo slim white,G-141,
+L-028,PrimeStore,Volta,Electronics,Volta PowerGo Slim White 20000 mAh Power Bank - Best Price,,2029,20000mah bank power powergo slim white,G-142,1.0
+L-029,Ankur Retail,Hydra,Home,Insulated Water Bottle Steel 750ml - Silver [Bill + Warranty],,859,750ml bottle insulated silver steel water,G-020,1.0
+L-030,Ankur Retail,Trekline,Footwear,"Trekline Runner 4 Running Shoes for Men (Navy, Size UK 9)",,2319,4 9 for men navy runner running shoe uk,G-119,1.0
+L-031,Ankur Retail,Snuggle,Home,Cotton Classic Bedsheet with 2 Pillow Covers | 100% Genuine,Double; Indigo,919,2 bedsheet classic cotton covers double indigo pillow with,G-103,1.0
+L-032,TechBazaar,Kairo,Wearables,"Kairoa Band 5 Fitness Band (Pink) - asli product, sealed",,3679,5 band band fitness pink,G-027,1.0
+L-033,HomeNeeds,Hydra,Home,Pack of 2 - Steel 750ml Insulated Water Botle,Silver,1639,750ml bottle insulated packtwo silver steel water,G-021,1.0
+L-034,ValueMart,Kairo,Wearables,"Kairo Fit 3 Smartwatch (45mm, Black)",,3529,3 45mm black fit smartwatch,G-028,1.0
+L-035,Ankur Retail,Nexa,Mobiles,Nexa P7 Pro Silver 6GB/128GB 5G Smartphone,,30539,128gb 5g 6gb p7 pro silver smartphone,G-058,1.0
+L-036,Metro Gadgets,Zentro,Mobiles,Zentro Z5s Smartphone ✅ Fast Delivery,4gb + 64gb; Graphite,16659,4gb 64gb graphite smartphone z5s,G-153,1.0
+L-037,ValueMart,Nexa,Mobiles,NEXA P7 Midnight Black 8GB 256GB 5G Smartphone | Original | Sealed Pack,,18339,256gb 5g 8gb black p7 smartphone,G-060,1.0
+L-038,Gupta Electronics,Trekline,Footwear,Trekline Runner 5 Running Shoes for Men | Original | Sealed Pack,Navy; Size UK 7,2499,5 7 for men navy runner running shoe uk,G-120,1.0
+L-039,TechBazaar,Volta,Electronics,"Volta PowerGo Slim Power Bank (Black, 10000 mAh) | 100% Genuine",,1479,10000mah bank black power powergo slim,G-143,1.0
+L-040,TechBazaar,Volta,Electronics,"Volta PowerGo Slim Power Bank - asli product, sealed",20000 mAh; Black,1789,20000mah bank black power powergo slim,G-140,1.0
+L-041,DealsHub,Clickr,Electronics,Wireless Mouse M300 - Black ✅ Fast Delivery,,1379,black m300 mouse wireless,G-017,1.0
+L-042,HomeNeeds,Auralis,Audio,Auralis Buds 4 Wireless Earbuds | Original | Sealed Pack,White,2179,4 buds earbuds white wireless,G-004,1.0
+L-043,DealsHub,Volta,Electronics,"PowerGo Power Bank (20000mAh, Black) - asli product, sealed",,2019,20000mah bank black power powergo,G-144,1.0
+L-044,MegaDeals India,Zest,Kitchen,Zest Crisp Air Fryer,White; 6L,3049,6l air crisp fryer white,G-169,1.0
+L-045,StepUp Footwear,Pristine,Kitchen,PRISTINE QuickBoil Electric Kettle (1.8L) (Pack of 2) with 1 Year Warranty,,5639,1.8l electric kettle packtwo quickboil,G-089,1.0
+L-046,UrbanKart,Nexa,Mobiles,"Nexa P7 5G Smartphone (Silver, 6gb + 128gb) [Bill + Warranty]",,20559,128gb 5g 6gb p7 silver smartphone,G-061,1.0
+L-047,Gupta Electronics,Nexa,Mobiles,Nexaa Note 11 Pro Blue 6GB/128GB 5G Smartphone with 1 Year Warranty,,30569,11 128gb 5g 6gb blue note pro smartphone,G-062,1.0
+L-048,Metro Gadgets,Nexa,Mobiles,"(Renewed) Nexa P8 5G Smartphone (6GB RAM, 128GB Storage, Blue) [Bill + Warranty]",,12969,128gb 5g 6gb blue p8 refurbished smartphone,G-063,1.0
+L-049,HomeNeeds,Trekline,Bags,"Voyager 45 Laptop Backpack (Olive) - asli product, sealed",,1979,45 backpack laptop olive voyager,G-110,1.0
+L-050,Sri Sai Traders,Snuggle,Home,"Snuggle Cotton Classic Bedsheet with 2 Pillow Covers (Indigo, Double) (Latest 2026 Model)",,879,2 bedsheet classic cotton covers double indigo pillow with,G-103,1.0
+L-051,QuickShip,Auralis,Audio,Auralis Buds 3 Lavender Wireless Earbuds - Best Price,,1899,3 buds earbuds lavender wireless,G-005,1.0
+L-052,QuickShip,Zest,Kitchen,Air Fryer Zest Crisp - 4L | Black [Bill + Warranty],,2789,4l air black crisp fryer,G-170,
+L-053,UrbanKart,Nexa,Mobiles,5G Smartphone Nexa Note 11 Pro - 6GB 128GB | Black,,25899,11 128gb 5g 6gb black note pro smartphone,G-055,1.0
+L-054,ShopRite Online,Nexa,Mobiles,P7 Pro 5G Smartphoen,8GB 256GB; Silver,27639,256gb 5g 8gb p7 pro silver smartphone,G-064,1.0
+L-055,DealsHub,Zentro,Mobiles,"ZENTRO Z5s Smartphone (Graphite, 4gb + 64gb) | 100% Genuine",,14619,4gb 64gb graphite smartphone z5s,G-153,1.0
+L-056,TechBazaar,Trekline,Bags,Laptop Backpack Voyager 45 - Black with 1 Year Warranty,,1889,45 backpack black laptop voyager,G-111,1.0
+L-057,MegaDeals India,Snuggle,Home,"Snuggle Cotton Classic Bedsheet with 2 Pillow Covers (Double, Indigo) | 100% Genuine",,869,2 bedsheet classic cotton covers double indigo pillow with,G-103,1.0
+L-058,MegaDeals India,Trekline,Footwear,Treklinea Runner 4 Grey Size UK 7 Running Shoes for Men | Original | Sealed Pack,,2319,4 7 for grey men runner running shoe uk,G-121,1.0
+L-059,HomeNeeds,Zentro,Mobiles,Smartphone Zentroa Z6 - 6GB 128GB | Graphite ✅ Fast Delivery,,18439,128gb 6gb graphite smartphone z6,G-154,1.0
+L-060,StepUp Footwear,Auralis,Audio,AURALIS Buds 4 Wireless Earbudss,Lavender,1979,4 buds earbuds lavender wireless,G-001,1.0
+L-061,StepUp Footwear,Zentro,Mobiles,"ZENTRO Z5s 6GB 128GB Mint Green Smartphone - asli product, sealed",,18489,128gb 6gb green smartphone z5s,G-155,1.0
+L-062,StepUp Footwear,Nexa,Mobiles,Nexa P7 5G Smartphone (Latest 2026 Model),"Black; 8GB RAM, 256GB Storage",18589,256gb 5g 8gb black p7 smartphone,G-060,1.0
+L-063,Metro Gadgets,Hydra,Home,Hydra Steel 1L Insulated Water Bottle | Original | Sealed Pack,Silver,889,1l bottle insulated silver steel water,G-022,1.0
+L-064,Ankur Retail,Shieldz,Mobile Accessories,Silicone Case Compatible with Nexa P7 Pro,Transparent shockproof cover.,319,case compatible cover. nexa p7 pro shockproof silicone transparent with,G-101,1.0
+L-065,Sri Sai Traders,Hydra,Home,"Steel 750ml Insulated Water Bottle (Teal) - asli product, sealed",,989,750ml bottle insulated steel teal water,G-023,1.0
+L-066,Sri Sai Traders,Nexa,Mobiles,"NEXA P8 5G Smartphone (Silver, 8GB 256GB) - asli product, sealed",,20659,256gb 5g 8gb p8 silver smartphone,G-065,1.0
+L-067,TechBazaar,Trekline,Bags,Trekline Voyager 45 Maroon Laptop Backpack (Latest 2026 Model),,1889,45 backpack laptop maroon voyager,G-112,1.0
+L-068,ValueMart,Nexa,Mobiles,"Nexa P7 Pro 5G Smartphone - asli product, sealed",6GB/128GB; Black,27449,128gb 5g 6gb black p7 pro smartphone,G-066,1.0
+L-069,Ankur Retail,Zentro,Mobiles,"Z5 Smartphoen (4GB RAM, 64GB Storage, Light Blue) | 100% Genuine",,15819,4gb 64gb blue smartphone z5,G-156,1.0
+L-070,MegaDeals India,Auralis,Audio,Auralis Buds 3 Lite Wireless Earbuds (Latest 2026 Model),Lavender,1819,3 buds earbuds lavender lite wireless,G-006,1.0
+L-071,UrbanKart,Zentro,Mobiles,"ZENTRO Z6 6GB 128GB Green Smartphone - asli product, sealed",,19649,128gb 6gb green smartphone z6,G-157,1.0
+L-072,MegaDeals India,Kairo,Wearables,Fit 2 45mm Pink Gold Smartwatch with 1 Year Warranty,,3689,2 45mm fit gold pink smartwatch,G-029,1.0
+L-073,Ankur Retail,Trekline,Footwear,"Trekline Runner 4 Running Shoes for Men (Grey, UK 7)",,2719,4 7 for grey men runner running shoe uk,G-121,1.0
+L-074,HomeNeeds,Nexa,Mobiles,NEXA P7 5G Smartphoen - Best Price,8GB/256GB; Midnight Black,18069,256gb 5g 8gb black p7 smartphone,G-060,1.0
+L-075,StepUp Footwear,Trekline,Footwear,"Trekline Runner 5 Running Shoes for Men (Size UK 9, Grey)",,2669,5 9 for grey men runner running shoe uk,G-122,1.0
+L-076,Metro Gadgets,Clickr,Electronics,Clickr M200 Wireless Mouse,Black,1529,black m200 mouse wireless,G-018,1.0
+L-077,ShopRite Online,Clickr,Electronics,Wireless Mouse Clickr M200 - Grey | Original | Sealed Pack,,1469,grey m200 mouse wireless,G-019,1.0
+L-078,ShopRite Online,Lumio,Electronics,Lumioa SmartBulb WiFi LED Bulb (9W),,1389,9w bulb led smartbulb wifi,G-047,1.0
+L-079,Sri Sai Traders,Nexa,Mobiles,"Nexa Note 11 5G Smartphone (Blue, 6GB/128GB)",,21129,11 128gb 5g 6gb blue note smartphone,G-067,1.0
+L-080,Ankur Retail,Lumio,Electronics,SmartBulb WiFi LED Bulb (Pack of 2) - Best Price,12 Watt,2689,12w bulb led packtwo smartbulb wifi,G-048,1.0
+L-081,MegaDeals India,Trekline,Footwear,"TREKLINE Runner 5 Running Shoes for Men (UK 7, Navy)",,2439,5 7 for men navy runner running shoe uk,G-120,1.0
+L-082,Metro Gadgets,Nexa,Mobiles,5G Smartphone P7 - 8GB/256GB | Silver ✅ Fast Delivery,,21469,256gb 5g 8gb p7 silver smartphone,G-068,
+L-083,ShopRite Online,Pristine,Kitchen,PRISTINE Mixie Pro Mixer Grinder 3 Jars (750W) ✅ Fast Delivery,,5029,3 750w grinder jars mixer mixie pro,G-090,1.0
+L-084,DealsHub,Zentro,Mobiles,"Z6 Smartphone (Light Blue, 6GB/128GB)",,18049,128gb 6gb blue smartphone z6,G-152,1.0
+L-085,StepUp Footwear,Trekline,Bags,Trekline Voyager 45 Laptop Backpack (Maroon) [Bill + Warranty],,1699,45 backpack laptop maroon voyager,G-112,1.0
+L-086,PrimeStore,Lumio,Electronics,Lumio SmartBulb 9 Watt WiFi LED Bulb,,1599,9w bulb led smartbulb wifi,G-047,1.0
+L-087,Metro Gadgets,Lumio,Electronics,"Vision 32 LED TV - asli product, sealed",,1569,32 led tv vision,G-049,1.0
+L-088,QuickShip,Snuggle,Home,Snuggle Cotton Classic Bedsheet with 2 Pillow Covers (Latest 2026 Model),King; Indigo,829,2 bedsheet classic cotton covers indigo king pillow with,G-104,1.0
+L-089,Ankur Retail,Lumio,Electronics,Lumio SmartBulb WiFi LED Bulb (9 Watt) Combo Set of 2,,2939,9w bulb led packtwo smartbulb wifi,G-050,1.0
+L-090,Sri Sai Traders,Clickr,Electronics,Clickr M300 Wireless Mouse (Black) (Latest 2026 Model),,1439,black m300 mouse wireless,G-017,1.0
+L-091,UrbanKart,Trekline,Bags,Trekline Voyager 35 Laptop Backpack (Latest 2026 Model),Black,1819,35 backpack black laptop voyager,G-113,1.0
+L-092,ShopRite Online,Auralis,Audio,Buds 3 Lite Black Wireless Earbuds,,1919,3 black buds earbuds lite wireless,G-007,1.0
+L-093,QuickShip,Auralis,Audio,Auralis Buds 3 Lite Wireless Earbuds (Lavender) (Pack of 2) | Original | Sealed Pack,,3259,3 buds earbuds lavender lite packtwo wireless,G-008,1.0
+L-094,QuickShip,Shieldz,Mobile Accessories,Silicone Case Compatible with Nexa P7 Pro,Transparent shockproof cover.,359,case compatible cover. nexa p7 pro shockproof silicone transparent with,G-101,1.0
+L-095,Metro Gadgets,Nexa,Mobiles,"Nexaa Note 11 Pro 5G Smartphone (8GB/256GB, Black) Certified Renewed",,21289,11 256gb 5g 8gb black note pro refurbished smartphone,G-069,1.0
+L-096,PrimeStore,Nexa,Mobiles,"5G Smartphone Nexa Note 11 Pro - Ocean Blue | 6GB RAM, 128GB Storage [Bill + Warranty]",,30439,11 128gb 5g 6gb blue note pro smartphone,G-062,1.0
+L-097,ShopRite Online,Zentro,Mobiles,"Zentro Z5 Light Blue 4GB RAM, 64GB Storage Smartphoen",,17559,4gb 64gb blue smartphone z5,G-156,1.0
+L-098,Sri Sai Traders,Kairo,Wearables,Kairo Band 5 Pink Fitness Band,,3649,5 band band fitness pink,G-027,1.0
+L-099,HomeNeeds,Trekline,Footwear,TREKLINE Trail 2 Navy UK 10 Running Shoes for Men ✅ Fast Delivery,,2419,10 2 for men navy running shoe trail uk,G-123,1.0
+L-100,DealsHub,Hydra,Home,Insulated Water Bottle Hydra Steel 750ml - Teal,,829,750ml bottle insulated steel teal water,G-023,1.0
+L-101,Gupta Electronics,Nexa,Mobiles,"NEXA P8 5G Smartphone (Blue, 6gb + 128gb) Certified Renewed | 100% Genuine",,15339,128gb 5g 6gb blue p8 refurbished smartphone,G-063,1.0
+L-102,PrimeStore,Kairo,Wearables,Kairo Fit 2 Black 45mm Smartwatch | Original | Sealed Pack,,3509,2 45mm black fit smartwatch,G-030,1.0
+L-103,QuickShip,Trekline,Footwear,"Treklinea Runner 5 Running Shoes for Men (Navy, Size UK 7) ✅ Fast Delivery",,2349,5 7 for men navy runner running shoe uk,G-120,1.0
+L-104,Metro Gadgets,Kairo,Wearables,Smartwatch Kairo Fit 3 - Black | 45mm with 1 Year Warranty,,3829,3 45mm black fit smartwatch,G-028,1.0
+L-105,QuickShip,Zentro,Mobiles,"Zentro Z5 Smartphone (Green, 6GB 128GB) - asli product, sealed",,18379,128gb 6gb green smartphone z5,G-158,1.0
+L-106,QuickShip,Auralis,Audio,Auralis Buds 3 Lite Wireless Earbuds (White) ✅ Fast Delivery,,1839,3 buds earbuds lite white wireless,G-009,
+L-107,QuickShip,Trekline,Bags,Trekline Voyager 45 Laptop Backpack with 1 Year Warranty,Olive,1629,45 backpack laptop olive voyager,G-110,1.0
+L-108,Sri Sai Traders,Zest,Kitchen,Zest Crisp Air Fryer [Bill + Warranty],Black; 6L,2649,6l air black crisp fryer,G-171,1.0
+L-109,ValueMart,Nexa,Mobiles,"Nexa P7 5G Smartphone (8GB 256GB, Blue)",,21519,256gb 5g 8gb blue p7 smartphone,G-070,1.0
+L-110,QuickShip,Trekline,Footwear,Running Shoes for Men TREKLINE Runner 4 - Navy | UK 7 with 1 Year Warranty,,2589,4 7 for men navy runner running shoe uk,G-124,1.0
+L-111,StepUp Footwear,Nexa,Mobiles,NEXA Note 11 Pro Ocean Blue 6GB 128GB 5G Smartphone with 1 Year Warranty,,28939,11 128gb 5g 6gb blue note pro smartphone,G-062,1.0
+L-112,Sri Sai Traders,Clickr,Electronics,Wireless Mouse CLICKR M200 - Black with 1 Year Warranty,,1529,black m200 mouse wireless,G-018,1.0
+L-113,QuickShip,Pristine,Kitchen,Mixie Lite 750 Watt Mixer Grinder 3 Jars,,3699,3 750w grinder jars lite mixer mixie,G-091,1.0
+L-114,ShopRite Online,Zentro,Mobiles,"Z5s Mint Green 6GB RAM, 128GB Storage Smartphone - asli product, sealed",,19419,128gb 6gb green smartphone z5s,G-155,1.0
+L-115,Gupta Electronics,Lumio,Electronics,Lumio Vision 43 LED TV - Best Price,,1379,43 led tv vision,G-051,1.0
+L-116,HomeNeeds,Kairo,Wearables,Kairo Band 5 Fitness Band - Best Price,Pink,3449,5 band band fitness pink,G-027,1.0
+L-117,Gupta Electronics,Nexa,Mobiles,5G Smartphone Note 11 - Silver | 8GB/256GB ✅ Fast Delivery,,20599,11 256gb 5g 8gb note silver smartphone,G-056,1.0
+L-118,UrbanKart,Volta,Electronics,Volta PowerGo Power Bank with 1 Year Warranty,10000mAh; White,1519,10000mah bank power powergo white,G-145,1.0
+L-119,ValueMart,Trekline,Bags,Laptop Backpack Trekline Voyager 45 - Black,,1779,45 backpack black laptop voyager,G-111,1.0
+L-120,TechBazaar,Zentro,Mobiles,Zentroa Z6 Smartphone | 100% Genuine,Graphite; 4GB/64GB,16389,4gb 64gb graphite smartphone z6,G-159,1.0
+L-121,Metro Gadgets,Pristine,Kitchen,Pristine InduCook Induction Cooktop (1600 Watt) | 100% Genuine,,2969,1600w cooktop inducook induction,G-092,1.0
+L-122,Gupta Electronics,Trekline,Footwear,"TREKLINE Runner 4 Running Shoes for Men (UK 10, Grey)",,2419,10 4 for grey men runner running shoe uk,G-116,1.0
+L-123,TechBazaar,Trekline,Footwear,"Runner 4 Running Shoes for Men (Grey, Size UK 10) | 100% Genuine",,2579,10 4 for grey men runner running shoe uk,G-116,1.0
+L-124,MegaDeals India,Zentro,Mobiles,Zentro Z5s Smartphoen - Best Price,"Sky Blue; 6GB RAM, 128GB Storage",19159,128gb 6gb blue smartphone z5s,G-160,1.0
+L-125,PrimeStore,Auralis,Audio,Auralis Bass 500 Bluetooth Headphones (Red) | Original | Sealed Pack,,1879,500 bass bluetooth headphones red,G-010,1.0
+L-126,ValueMart,Trekline,Footwear,"Trekline Trail 2 Running Shoe for Men (Navy, UK 8) | 100% Genuine",,2309,2 8 for men navy running shoe trail uk,G-125,1.0
+L-127,StepUp Footwear,Auralis,Audio,Wireless Earbuds Auralis Buds 4 - Black (Latest 2026 Model),,1949,4 black buds earbuds wireless,G-011,1.0
+L-128,QuickShip,Volta,Electronics,"Volta PowerGo Power Bank (White, 10000 mAh)",,1619,10000mah bank power powergo white,G-145,1.0
+L-129,DealsHub,Nexa,Mobiles,5G Smartphone Note 11 Pro - 8GB/256GB | Ocean Blue ✅ Fast Delivery,,28009,11 256gb 5g 8gb blue note pro smartphone,G-071,1.0
+L-130,Metro Gadgets,Snuggle,Home,Bedsheet with 2 Pillow Covers Snuggle Cotton Classic - White | Double,,909,2 bedsheet classic cotton covers double pillow white with,G-105,1.0
+L-131,UrbanKart,Zentro,Mobiles,Z5 Mint Green 6GB/128GB Smartphone ✅ Fast Delivery,,20389,128gb 6gb green smartphone z5,G-158,1.0
+L-132,QuickShip,Hydra,Home,Hydraa Steel 750ml Insulated Water Bottle (Teal),,979,750ml bottle insulated steel teal water,G-023,1.0
+L-133,Sri Sai Traders,Pristine,Kitchen,Pristine Mixie Pro Mixer Grinder 3 Jars,750W,5089,3 750w grinder jars mixer mixie pro,G-090,1.0
+L-134,StepUp Footwear,Nexa,Mobiles,"NEXA Note 11 Pro 5G Smartphoen (8GB/256GB, Silver) ✅ Fast Delivery",,26799,11 256gb 5g 8gb note pro silver smartphone,G-057,1.0
+L-135,PrimeStore,Pristine,Kitchen,Mixer Grinder 3 Jars Mixie Lite - 750W,,3939,3 750w grinder jars lite mixer mixie,G-091,1.0
+L-136,ShopRite Online,Kairo,Wearables,"Kairo Fit 3 Smartwatch (45mm, Black) | 100% Genuine",,3449,3 45mm black fit smartwatch,G-028,1.0
+L-137,StepUp Footwear,Pristine,Kitchen,PRISTINE InduCook Induction Cooktop | 100% Genuine,1600 Watt,3179,1600w cooktop inducook induction,G-092,1.0
+L-138,HomeNeeds,Trekline,Footwear,"TREKLINE Trail 2 Grey Size UK 7 Running Shoes for Men - asli product, sealed",,2549,2 7 for grey men running shoe trail uk,G-126,1.0
+L-139,Sri Sai Traders,Pristine,Kitchen,Pack of 2 - Pristinea QuickBoil Electric Kettle (1.8L) | Original | Sealed Pack,,4789,1.8l electric kettle packtwo quickboil,G-089,1.0
+L-140,Ankur Retail,Pristine,Kitchen,"PRISTINE Mixie Pro 750 Watt Mixer Grinder 3 Jars - asli product, sealed",,4609,3 750w grinder jars mixer mixie pro,G-090,1.0
+L-141,DealsHub,Zentro,Mobiles,Zentro Z5 Smartphone with 1 Year Warranty,Graphite; 4gb + 64gb,16299,4gb 64gb graphite smartphone z5,G-161,1.0
+L-142,Gupta Electronics,Shieldz,Mobile Accessories,Silicone Case Compatible with Nexa P7 Pro,Transparent shockproof cover.,349,case compatible cover. nexa p7 pro shockproof silicone transparent with,G-101,1.0
+L-143,ValueMart,Nexa,Mobiles,(Renewed) NEXA P8 8GB/256GB Midnight Black 5G Smartphone | 100% Genuine,,13809,256gb 5g 8gb black p8 refurbished smartphone,G-054,1.0
+L-144,StepUp Footwear,Zest,Kitchen,"Zest Crisp Air Fryer (Black, 6L) - asli product, sealed",,3179,6l air black crisp fryer,G-171,1.0
+L-145,TechBazaar,Nexa,Mobiles,"NEXA P7 5G Smartphone (8GB RAM, 256GB Storage, Midnight Black) | 100% Genuine",,20509,256gb 5g 8gb black p7 smartphone,G-060,1.0
+L-146,UrbanKart,Trekline,Footwear,TREKLINE Runner 4 Running Shoes for Men,Grey; Size UK 9,2749,4 9 for grey men runner running shoe uk,G-127,1.0
+L-147,Ankur Retail,Volta,Electronics,"PowerGo Slim Power Bank (Black, 20000 mAh) Combo Set of 2 - Best Price",,3569,20000mah bank black packtwo power powergo slim,G-146,1.0
+L-148,Ankur Retail,Auralis,Audio,Buds 3 Wireless Earbuds ✅ Fast Delivery,Lavender,1869,3 buds earbuds lavender wireless,G-005,1.0
+L-149,Ankur Retail,Trekline,Footwear,Running Shoes for Men Trekline Runner 5 - Grey | UK 7 | 100% Genuine,,2279,5 7 for grey men runner running shoe uk,G-128,1.0
+L-150,Ankur Retail,Nexa,Mobiles,P8 5G Smartphoen - Best Price,Midnight Black; 6GB/128GB,18789,128gb 5g 6gb black p8 smartphone,G-072,
+L-151,MegaDeals India,Kairo,Wearables,"(Renewed) Kairo Fit 2 Max Smartwatch (41mm, Black)",,3369,2 41mm black fit max refurbished smartwatch,G-031,
+L-152,ValueMart,Trekline,Footwear,Trekline Runner 5 Size UK 9 Navy Running Shoes for Men [Bill + Warranty],,2529,5 9 for men navy runner running shoe uk,G-129,1.0
+L-153,PrimeStore,Pristine,Kitchen,InduCook 1600W Induction Cooktop | Original | Sealed Pack,,2929,1600w cooktop inducook induction,G-092,1.0
+L-154,ValueMart,Trekline,Footwear,Runner 4 Grey UK 7 Running Shoe for Men,,2319,4 7 for grey men runner running shoe uk,G-121,1.0
+L-155,UrbanKart,Zentro,Mobiles,"Smartphoen Zentro Z5s - Light Blue | 4GB RAM, 64GB Storage | 100% Genuine",,16409,4gb 64gb blue smartphone z5s,G-162,1.0
+L-156,StepUp Footwear,Trekline,Footwear,Running Shoes for Men TREKLINE Trail 2 - Navy | UK 9 ✅ Fast Delivery,,2369,2 9 for men navy running shoe trail uk,G-130,1.0
+L-157,Ankur Retail,Trekline,Footwear,Running Shoes for Men Runner 4 - UK 10 | Grey,,2719,10 4 for grey men runner running shoe uk,G-116,1.0
+L-158,Sri Sai Traders,Auralis,Audio,Auralis Buds 3 Lite Wireless Earbuds (Lavender) (Latest 2026 Model),,1809,3 buds earbuds lavender lite wireless,G-006,1.0
+L-159,HomeNeeds,Pristine,Kitchen,Pristine QuickBoil Steel Electric Kettle (1.2L) - Best Price,,3179,1.2l electric kettle quickboil steel,G-093,
+L-160,Ankur Retail,Auralis,Audio,Auralisa Buds 3 Lite Lavender Wireless Earbuds Combo Set of 2,,3929,3 buds earbuds lavender lite packtwo wireless,G-008,1.0
+L-161,PrimeStore,Kairo,Wearables,Fit 3 Smartwatch,Black; 45mm,3839,3 45mm black fit smartwatch,G-028,1.0
+L-162,PrimeStore,Trekline,Footwear,Running Shoes for Men TREKLINE Runner 4 - Navy | UK 9,,2699,4 9 for men navy runner running shoe uk,G-119,1.0
+L-163,Ankur Retail,Nexa,Mobiles,"P8 Midnight Black 8GB RAM, 256GB Storage 5G Smartphone - Best Price",,18219,256gb 5g 8gb black p8 smartphone,G-053,1.0
+L-164,Metro Gadgets,Trekline,Footwear,Treklinea Runner 4 Running Shoes for Men,Size UK 7; Grey,2699,4 7 for grey men runner running shoe uk,G-121,1.0
+L-165,DealsHub,Clickr,Electronics,Clickr M200 Wireless Mouse ✅ Fast Delivery,Grey,1409,grey m200 mouse wireless,G-019,1.0
+L-166,StepUp Footwear,Kairo,Wearables,KAIRO Fit 2 Smartwatch,45mm; Pink Gold,3669,2 45mm fit gold pink smartwatch,G-029,1.0
+L-167,ShopRite Online,Volta,Electronics,Power Bank Volta PowerGo - Black | 10000 mAh | Original | Sealed Pack,,1359,10000mah bank black power powergo,G-147,1.0
+L-168,QuickShip,Trekline,Footwear,TREKLINE Trail 2 Navy UK 10 Running Shoes for Men (Latest 2026 Model),,2629,10 2 for men navy running shoe trail uk,G-123,1.0
+L-169,MegaDeals India,Trekline,Footwear,"Trekline Runner 5 Running Shoes for Men (Grey, Size UK 7) with 1 Year Warranty",,2339,5 7 for grey men runner running shoe uk,G-128,1.0
+L-170,QuickShip,Zentro,Mobiles,ZENTRO Z5 Smartphone - Best Price,Graphite; 6GB/128GB,19759,128gb 6gb graphite smartphone z5,G-151,1.0
+L-171,StepUp Footwear,Lumio,Electronics,Vision 32 LED TV,,1499,32 led tv vision,G-049,1.0
+L-172,Sri Sai Traders,Volta,Electronics,VOLTA PowerGo Slim Power Bank,Black; 20000mAh,1859,20000mah bank black power powergo slim,G-140,1.0
+L-173,Sri Sai Traders,Hydra,Home,Steel 1L Insulated Water Bottle,Teal,949,1l bottle insulated steel teal water,G-024,1.0
+L-174,UrbanKart,Auralis,Audio,Auralis Bass 500 Bluetooth Headphones (Latest 2026 Model),Red,2109,500 bass bluetooth headphones red,G-010,1.0
+L-175,PrimeStore,Lumio,Electronics,WiFi LED Bulb SmartBulb - 12W with 1 Year Warranty,,1409,12w bulb led smartbulb wifi,G-046,1.0
+L-176,Ankur Retail,Nexa,Mobiles,NEXA P7 Pro 5G Smartphone,8gb + 256gb; Silver,29269,256gb 5g 8gb p7 pro silver smartphone,G-064,1.0
+L-177,TechBazaar,Kairo,Wearables,Smartwatch Kairo Fit 2 Max - 45mm | Pink Gold with 1 Year Warranty,,4779,2 45mm fit gold max pink smartwatch,G-032,1.0
+L-178,ShopRite Online,Nexa,Mobiles,Nexa P8 8GB 256GB Silver 5G Smartphone ✅ Fast Delivery,,20079,256gb 5g 8gb p8 silver smartphone,G-065,1.0
+L-179,TechBazaar,Auralis,Audio,AURALIS Buds 3 Lite Wireless Earbuds ✅ Fast Delivery,Black,1819,3 black buds earbuds lite wireless,G-007,1.0
+L-180,ShopRite Online,Snuggle,Home,Snuggle Cotton Classic Grey King Bedsheet with 2 Pillow Covers | Original | Sealed Pack,,859,2 bedsheet classic cotton covers grey king pillow with,G-106,1.0
+L-181,ShopRite Online,Auralis,Audio,Buds 3 Wireless Earbuds (Lavender) with 1 Year Warranty,,1949,3 buds earbuds lavender wireless,G-005,1.0
+L-182,Sri Sai Traders,Nexa,Mobiles,Nexa Note 11 Pro 5G Smartphone,Silver; 8gb + 256gb,27409,11 256gb 5g 8gb note pro silver smartphone,G-057,1.0
+L-183,MegaDeals India,Nexa,Mobiles,"Nexa Note 11 Pro 5G Smartphoen (6GB/128GB, Black)",,27589,11 128gb 5g 6gb black note pro smartphone,G-055,1.0
+L-184,MegaDeals India,Trekline,Footwear,Trail 2 UK 8 Grey Running Shoes for Men with 1 Year Warranty,,2559,2 8 for grey men running shoe trail uk,G-131,1.0
+L-185,DealsHub,Volta,Electronics,"VOLTA PowerGo Slim Power Bank (White, 10000 mAh) (Pack of 2)",,2649,10000mah bank packtwo power powergo slim white,G-148,1.0
+L-186,UrbanKart,Lumio,Electronics,Lumio SmartBulb WiFi LED Bulb (12W) Combo Set of 2,,2829,12w bulb led packtwo smartbulb wifi,G-048,1.0
+L-187,ValueMart,Auralis,Audio,Wireless Earbudss Auralis Buds 4 - Black ✅ Fast Delivery,,2059,4 black buds earbuds wireless,G-011,1.0
+L-188,StepUp Footwear,Trekline,Footwear,Running Shoes for Men Trekline Runner 4 - Size UK 10 | Grey ✅ Fast Delivery,,2739,10 4 for grey men runner running shoe uk,G-116,1.0
+L-189,PrimeStore,Zest,Kitchen,ZEST Crisp Black 6L Air Fryer | 100% Genuine,,2999,6l air black crisp fryer,G-171,1.0
+L-190,TechBazaar,Trekline,Footwear,TREKLINE Trail 2 Running Shoes for Men - Best Price,UK 9; Grey,2699,2 9 for grey men running shoe trail uk,G-132,
+L-191,Sri Sai Traders,Nexa,Mobiles,NEXA P7 5G Smartphoen | Original | Sealed Pack,Blue; 6GB 128GB,19329,128gb 5g 6gb blue p7 smartphone,G-073,1.0
+L-192,QuickShip,Nexa,Mobiles,5G Smartphone Nexa Note 11 - Black | 6GB 128GB,,20869,11 128gb 5g 6gb black note smartphone,G-074,1.0
+L-193,HomeNeeds,Nexa,Mobiles,Nexaa Note 11 Pro 8gb + 256gb Blue 5G Smartphoen - Best Price,,27239,11 256gb 5g 8gb blue note pro smartphone,G-071,1.0
+L-194,ValueMart,Volta,Electronics,Power Bank Volta PowerGo Slim - White | 20000mAh with 1 Year Warranty,,1809,20000mah bank power powergo slim white,G-142,1.0
+L-195,Gupta Electronics,Kairo,Wearables,Fitness Band KAIRO Band 5 - Teal ✅ Fast Delivery,,3769,5 band band fitness teal,G-033,
+L-196,UrbanKart,Nexa,Mobiles,"NEXA P7 5G Smartphone (8gb + 256gb, Ocean Blue) ✅ Fast Delivery",,20939,256gb 5g 8gb blue p7 smartphone,G-070,1.0
+L-197,Sri Sai Traders,Kairo,Wearables,(Renewed) Kairo Fit 3 Smartwatch - Best Price,41mm; Pink Gold,2369,3 41mm fit gold pink refurbished smartwatch,G-034,1.0
+L-198,QuickShip,Snuggle,Home,Bedsheet with 2 Pillow Covers SNUGGLE Cotton Classic - White | King Combo Set of 2,,1589,2 bedsheet classic cotton covers king packtwo pillow white with,G-107,1.0
+L-199,DealsHub,Kairo,Wearables,"Kairo Fit 2 Max Smartwatch (Black, 45mm) [Bill + Warranty]",,4789,2 45mm black fit max smartwatch,G-035,
+L-200,UrbanKart,Nexa,Mobiles,"Nexa P7 Pro 5G Smartphone (6GB/128GB, Midnight Black) | Original | Sealed Pack",,25349,128gb 5g 6gb black p7 pro smartphone,G-066,1.0
+L-201,Gupta Electronics,Zentro,Mobiles,"Zentro Z6 Smartphone (6GB/128GB, Light Blue)",,18489,128gb 6gb blue smartphone z6,G-152,1.0
+L-202,Metro Gadgets,Auralis,Audio,Auralis Buds 4 Wireless Earbuds,Lavender,2149,4 buds earbuds lavender wireless,G-001,1.0
+L-203,ShopRite Online,Nexa,Mobiles,Note 11 Pro 5G Smartphone,Black; 8gb + 256gb,27569,11 256gb 5g 8gb black note pro smartphone,G-075,1.0
+L-204,TechBazaar,Nexa,Mobiles,"5G Smartphone Nexa P8 - 8GB/256GB | Black - asli product, sealed",,18529,256gb 5g 8gb black p8 smartphone,G-053,1.0
+L-205,PrimeStore,Trekline,Bags,Voyager 35 Laptop Backpack (Olive),,1839,35 backpack laptop olive voyager,G-114,1.0
+L-206,Metro Gadgets,Trekline,Footwear,"Runner 4 Running Shoes for Men (UK 7, Navy) [Bill + Warranty]",,2619,4 7 for men navy runner running shoe uk,G-124,1.0
+L-207,Sri Sai Traders,Trekline,Bags,Voyager 35 Laptop Backpack (Maroon),,1819,35 backpack laptop maroon voyager,G-115,
+L-208,Ankur Retail,Trekline,Footwear,Running Shoes for Men Runner 4 - Grey | Size UK 9 [Bill + Warranty],,2399,4 9 for grey men runner running shoe uk,G-127,1.0
+L-209,Gupta Electronics,Hydra,Home,Steel 1L Insulated Water Bottle,Silver,969,1l bottle insulated silver steel water,G-022,1.0
+L-210,DealsHub,Kairo,Wearables,Kairo Fit 2 Smartwatch [Bill + Warranty],Pink Gold; 45mm,3789,2 45mm fit gold pink smartwatch,G-029,1.0
+L-211,QuickShip,Kairo,Wearables,"Kairo Fit 3 Smartwatch (Pink Gold, 45mm)",,3279,3 45mm fit gold pink smartwatch,G-036,
+L-212,ShopRite Online,Snuggle,Home,"Snuggle Cotton Classic Bedsheet with 2 Pillow Covers (Double, White) [Bill + Warranty]",,849,2 bedsheet classic cotton covers double pillow white with,G-105,1.0
+L-213,DealsHub,Nexa,Mobiles,Nexa P7 Pro 5G Smartphone,Silver; 8gb + 256gb,25669,256gb 5g 8gb p7 pro silver smartphone,G-064,1.0
+L-214,PrimeStore,Volta,Electronics,Pack of 2 - Power Bank Volta PowerGo Slim - 10000mAh | White | Original | Sealed Pack,,2599,10000mah bank packtwo power powergo slim white,G-148,1.0
+L-215,Gupta Electronics,Zentro,Mobiles,Zentro Z6 4gb + 64gb Sky Blue Smartphone,,17469,4gb 64gb blue smartphone z6,G-163,
+L-216,DealsHub,Lumio,Electronics,SmartBulb WiFi LED Bulb (12W) - Best Price,,1509,12w bulb led smartbulb wifi,G-046,1.0
+L-217,HomeNeeds,Zest,Kitchen,Crisp Air Fryer,6L; Black,2939,6l air black crisp fryer,G-171,1.0
+L-218,ShopRite Online,Nexa,Mobiles,5G Smartphoen Nexa P7 Pro - Blue | 8GB/256GB - Refurbished - Best Price,,21409,256gb 5g 8gb blue p7 pro refurbished smartphone,G-076,1.0
+L-219,ValueMart,Nexa,Mobiles,"NEXA P7 Pro Ocean Blue 8GB/256GB 5G Smartphone - asli product, sealed",,27509,256gb 5g 8gb blue p7 pro smartphone,G-077,1.0
+L-220,Gupta Electronics,Auralis,Audio,Auralis Buds 3 Lite Black Wireless Earbuds,,1929,3 black buds earbuds lite wireless,G-007,1.0
+L-221,StepUp Footwear,Kairo,Wearables,KAIRO Fit 2 Black 45mm Smartwatch,,3369,2 45mm black fit smartwatch,G-030,1.0
+L-222,HomeNeeds,Hydra,Home,Hydra Steel 1L Teal Insulated Water Bottle with 1 Year Warranty,,979,1l bottle insulated steel teal water,G-024,1.0
+L-223,UrbanKart,Trekline,Footwear,Running Shoe for Men Trekline Runner 5 - Grey | UK 9 [Bill + Warranty],,2639,5 9 for grey men runner running shoe uk,G-122,1.0
+L-224,TechBazaar,Volta,Electronics,"Voltaa PowerGo Power Bank (White, 20000 mAh) [Bill + Warranty]",,1919,20000mah bank power powergo white,G-149,1.0
+L-225,UrbanKart,Trekline,Footwear,Running Shoe for Men Runner 5 - Size UK 8 | Grey,,2389,5 8 for grey men runner running shoe uk,G-133,
+L-226,Gupta Electronics,Auralis,Audio,Wireless Earbuds AURALIS Buds 4 - White (Latest 2026 Model),,2149,4 buds earbuds white wireless,G-004,1.0
+L-227,Sri Sai Traders,Kairo,Wearables,Smartwatch Fit 2 Max - 41mm | Black | Original | Sealed Pack,,4629,2 41mm black fit max smartwatch,G-037,
+L-228,PrimeStore,Trekline,Footwear,"Runner 4 Running Shoes for Men (Grey, UK 9) | Original | Sealed Pack",,2589,4 9 for grey men runner running shoe uk,G-127,1.0
+L-229,MegaDeals India,Trekline,Bags,Trekline Voyager 45 Maroon Laptop Backpack with 1 Year Warranty,,1789,45 backpack laptop maroon voyager,G-112,1.0
+L-230,PrimeStore,Auralis,Audio,Bass 700 Bluetooth Headphones (Red) | 100% Genuine,,2029,700 bass bluetooth headphones red,G-012,
+L-231,Sri Sai Traders,Nexa,Mobiles,5G Smartphone NEXA P8 - 6gb + 128gb | Blue Certified Renewed | Original | Sealed Pack,,13889,128gb 5g 6gb blue p8 refurbished smartphone,G-063,1.0
+L-232,Metro Gadgets,Pristine,Kitchen,Pristine QuickBoil Electric Kettle (Latest 2026 Model),1.2L,3089,1.2l electric kettle quickboil,G-094,1.0
+L-233,HomeNeeds,Kairo,Wearables,KAIRO Band 5 Fitness Band (Black) - Best Price,,3469,5 band band black fitness,G-038,1.0
+L-234,Gupta Electronics,Trekline,Footwear,"Running Shoes for Men Trekline Runner 4 - Size UK 10 | Navy - asli product, sealed",,2379,10 4 for men navy runner running shoe uk,G-134,
+L-235,PrimeStore,Hydra,Home,Insulated Water Bottle Hydra Steel 1L - Teal (Latest 2026 Model),,989,1l bottle insulated steel teal water,G-024,1.0
+L-236,UrbanKart,Volta,Electronics,"VOLTA PowerGo Slim Power Bank (Black, 20000 mAh) - asli product, sealed",,1689,20000mah bank black power powergo slim,G-140,1.0
+L-237,Ankur Retail,Nexa,Mobiles,"Nexaa P7 5G Smartphoen (Silver, 6GB RAM, 128GB Storage) - asli product, sealed",,20809,128gb 5g 6gb p7 silver smartphone,G-061,1.0
+L-238,PrimeStore,Hydra,Home,Insulated Water Bottle Hydra Steel 750ml - Silver ✅ Fast Delivery,,959,750ml bottle insulated silver steel water,G-020,1.0
+L-239,Sri Sai Traders,Zentro,Mobiles,Smartphone Zentro Z6 - Graphite | 6GB 128GB,,20309,128gb 6gb graphite smartphone z6,G-154,1.0
+L-240,UrbanKart,Pristine,Kitchen,Electric Kettle Pristine QuickBoil - 1.2L ✅ Fast Delivery,,2729,1.2l electric kettle quickboil,G-094,1.0
+L-241,TechBazaar,Nexa,Mobiles,NEXA P8 Silver 8GB 256GB 5G Smartphoen with 1 Year Warranty,,20799,256gb 5g 8gb p8 silver smartphone,G-065,1.0
+L-242,StepUp Footwear,Hydra,Home,Steel 1L Insulated Water Bottle - Best Price,Silver,959,1l bottle insulated silver steel water,G-022,1.0
+L-243,Gupta Electronics,Trekline,Footwear,Trekline Runner 4 Running Shoes for Men - Best Price,UK 9; Navy,2349,4 9 for men navy runner running shoe uk,G-119,1.0
+L-244,Gupta Electronics,Nexa,Mobiles,Nexa Note 11 Blue 8GB/256GB 5G Smartphone - Best Price,,19389,11 256gb 5g 8gb blue note smartphone,G-078,
+L-245,Ankur Retail,Snuggle,Home,"SNUGGLE Cotton Classic Bedsheet with 2 Pillow Covers (Grey, Double) - asli product, sealed",,869,2 bedsheet classic cotton covers double grey pillow with,G-108,1.0
+L-246,Metro Gadgets,Trekline,Footwear,"TREKLINE Runner 5 Grey Size UK 7 Running Shoes for Men - asli product, sealed",,2719,5 7 for grey men runner running shoe uk,G-128,1.0
+L-247,HomeNeeds,Pristine,Kitchen,PRISTINE Mixie Pro 500W Mixer Grinder 3 Jars [Bill + Warranty],,4109,3 500w grinder jars mixer mixie pro,G-095,1.0
+L-248,Ankur Retail,Lumio,Electronics,LED TV Lumio Vision 55 | 100% Genuine,,2249,55 led tv vision,G-052,
+L-249,QuickShip,Nexa,Mobiles,"NEXA P7 6GB RAM, 128GB Storage Midnight Black 5G Smartphone",,18519,128gb 5g 6gb black p7 smartphone,G-079,1.0
+L-250,Gupta Electronics,Trekline,Footwear,"Runner 4 Running Shoes for Men (Grey, UK 8) with 1 Year Warranty",,2679,4 8 for grey men runner running shoe uk,G-117,1.0
+L-251,Metro Gadgets,Trekline,Bags,Trekline Voyager 45 Laptop Backpack,Maroon,1639,45 backpack laptop maroon voyager,G-112,1.0
+L-252,UrbanKart,Zentro,Mobiles,"Zentro Z5s Smartphone (Light Blue, 6GB RAM, 128GB Storage) (Latest 2026 Model)",,19299,128gb 6gb blue smartphone z5s,G-160,1.0
+L-253,QuickShip,Auralis,Audio,Pack of 2 - Bass 700 Red Bluetooth Headphones with 1 Year Warranty,,3239,700 bass bluetooth headphones packtwo red,G-013,
+L-254,QuickShip,Zentro,Mobiles,Zentro Z6 Smartphoen | Original | Sealed Pack,6gb + 128gb; Graphite,19229,128gb 6gb graphite smartphone z6,G-154,1.0
+L-255,Gupta Electronics,Trekline,Bags,Voyager 35 Olive Laptop Backpack,,1669,35 backpack laptop olive voyager,G-114,1.0
+L-256,ShopRite Online,Trekline,Footwear,TREKLINE Trail 2 UK 8 Grey Running Shoes for Men,,2519,2 8 for grey men running shoe trail uk,G-131,1.0
+L-257,QuickShip,Lumio,Electronics,LED TV LUMIO Vision 43 (Latest 2026 Model),,1569,43 led tv vision,G-051,1.0
+L-258,Sri Sai Traders,Zentro,Mobiles,Zentro Z6 6GB 128GB Mint Green Smartphoen | Original | Sealed Pack,,18269,128gb 6gb green smartphone z6,G-157,1.0
+L-259,QuickShip,Nexa,Mobiles,"Nexa Note 11 5G Smartphone (8gb + 256gb, Black) ✅ Fast Delivery",,21879,11 256gb 5g 8gb black note smartphone,G-080,1.0
+L-260,DealsHub,Nexa,Mobiles,"5G Smartphone Nexaa Note 11 Pro - 8GB RAM, 256GB Storage | Silver [Bill + Warranty]",,28869,11 256gb 5g 8gb note pro silver smartphone,G-057,1.0
+L-261,MegaDeals India,Snuggle,Home,Snuggle Cotton Classic Bedsheet with 2 Pillow Covers,Grey; Double,849,2 bedsheet classic cotton covers double grey pillow with,G-108,1.0
+L-262,ShopRite Online,Nexa,Mobiles,"Nexa Note 11 8gb + 256gb Ocean Blue 5G Smartphone Certified Renewed - asli product, sealed",,13269,11 256gb 5g 8gb blue note refurbished smartphone,G-081,1.0
+L-263,Sri Sai Traders,Kairo,Wearables,Kairo Fit 2 Max 45mm Pink Gold Smartwatch,,4559,2 45mm fit gold max pink smartwatch,G-032,1.0
+L-264,Sri Sai Traders,Pristine,Kitchen,"Pristinea InduCook 1600W Induction Cooktop - asli product, sealed",,3079,1600w cooktop inducook induction,G-092,1.0
+L-265,ShopRite Online,Volta,Electronics,PowerGo 20000mAh White Power Bank | 100% Genuine,,2039,20000mah bank power powergo white,G-149,1.0
+L-266,UrbanKart,Nexa,Mobiles,Nexa Note 11 Midnight Black 8GB/256GB 5G Smartphone - Best Price,,19579,11 256gb 5g 8gb black note smartphone,G-080,1.0
+L-267,UrbanKart,Auralis,Audio,Auralis Bass 500 Bluetooth Headphones (Black) [Bill + Warranty],,1959,500 bass black bluetooth headphones,G-014,1.0
+L-268,MegaDeals India,Trekline,Footwear,"Running Shoes for Men Trekline Runner 4 - Grey | Size UK 8 - asli product, sealed",,2599,4 8 for grey men runner running shoe uk,G-117,1.0
+L-269,Sri Sai Traders,Nexa,Mobiles,"Nexaa P7 Pro 5G Smartphone (8GB RAM, 256GB Storage, Ocean Blue) Certified Renewed",,21459,256gb 5g 8gb blue p7 pro refurbished smartphone,G-076,1.0
+L-270,StepUp Footwear,Nexa,Mobiles,5G Smartphoen Nexaa Note 11 - Silver | 8GB/256GB ✅ Fast Delivery,,19869,11 256gb 5g 8gb note silver smartphone,G-056,1.0
+L-271,UrbanKart,Trekline,Footwear,"TREKLINE Runner 4 Running Shoes for Men (Navy, Size UK 8) - asli product, sealed",,2369,4 8 for men navy runner running shoe uk,G-135,1.0
+L-272,UrbanKart,Nexa,Mobiles,5G Smartphoen Nexa P8 - Ocean Blue | 6GB/128GB,,20399,128gb 5g 6gb blue p8 smartphone,G-082,1.0
+L-273,QuickShip,Nexa,Mobiles,"Nexa Note 11 Pro 5G Smartphone (8GB RAM, 256GB Storage, Midnight Black) [Bill + Warranty]",,26839,11 256gb 5g 8gb black note pro smartphone,G-075,1.0
+L-274,ShopRite Online,Nexa,Mobiles,5G Smartphone P7 - 8gb + 256gb | Ocean Blue | 100% Genuine,,18599,256gb 5g 8gb blue p7 smartphone,G-070,1.0
+L-275,ValueMart,Nexa,Mobiles,"Nexa Note 11 Pro 5G Smartphone (Black, 6gb + 128gb) - asli product, sealed",,30539,11 128gb 5g 6gb black note pro smartphone,G-055,1.0
+L-276,PrimeStore,Nexa,Mobiles,"NEXA P7 Pro 8GB RAM, 256GB Storage Black 5G Smartphone ✅ Fast Delivery",,27379,256gb 5g 8gb black p7 pro smartphone,G-059,1.0
+L-277,Gupta Electronics,Hydra,Home,HYDRA Steel 1L Teal Insulated Water Bottle | Original | Sealed Pack,,969,1l bottle insulated steel teal water,G-024,1.0
+L-278,StepUp Footwear,Kairo,Wearables,Fit 3 41mm Rose Gold Smartwatch Certified Renewed (Latest 2026 Model),,2489,3 41mm fit gold refurbished rose smartwatch,G-039,
+L-279,Gupta Electronics,Zentro,Mobiles,Z5 Smartphone,Light Blue; 6GB 128GB,20069,128gb 6gb blue smartphone z5,G-164,
+L-280,Sri Sai Traders,Nexa,Mobiles,"Nexa Note 11 Pro 5G Smartphone (6GB RAM, 128GB Storage, Silver) - asli product, sealed",,26749,11 128gb 5g 6gb note pro silver smartphone,G-083,1.0
+L-281,ValueMart,Snuggle,Home,Bedsheet with 2 Pillow Covers Snuggle Cotton Classic - King | White - Best Price,,889,2 bedsheet classic cotton covers king pillow white with,G-109,1.0
+L-282,UrbanKart,Kairo,Wearables,"Fit 2 Smartwatch (45mm, Black) - asli product, sealed",,3549,2 45mm black fit smartwatch,G-030,1.0
+L-283,Metro Gadgets,Zentro,Mobiles,"Z5s Smartphone (Green, 6GB 128GB) | 100% Genuine",,19939,128gb 6gb green smartphone z5s,G-155,1.0
+L-284,DealsHub,Nexa,Mobiles,Nexaa P7 Pro 8GB 256GB Ocean Blue 5G Smartphone - Best Price,,30439,256gb 5g 8gb blue p7 pro smartphone,G-077,1.0
+L-285,Gupta Electronics,Auralis,Audio,Auralisa Bass 500 Bluetooth Headphones (Black) ✅ Fast Delivery,,1879,500 bass black bluetooth headphones,G-014,1.0
+L-286,UrbanKart,Zentro,Mobiles,"Smartphoen Zentro Z6 - Green | 4GB RAM, 64GB Storage | 100% Genuine",,16549,4gb 64gb green smartphone z6,G-165,1.0
+L-287,HomeNeeds,Volta,Electronics,PowerGo Slim Power Bank Combo Set of 2 | 100% Genuine,Black; 20000mAh,3649,20000mah bank black packtwo power powergo slim,G-146,1.0
+L-288,MegaDeals India,Nexa,Mobiles,"Nexa P7 5G Smartphone (Black, 8GB RAM, 256GB Storage) | Original | Sealed Pack",,21119,256gb 5g 8gb black p7 smartphone,G-060,1.0
+L-289,Ankur Retail,Kairo,Wearables,Fitness Band Kairo Band 5 - Black,,3419,5 band band black fitness,G-038,1.0
+L-290,PrimeStore,Trekline,Footwear,Running Shoes for Men Trekline Runner 5 - Grey | Size UK 9 ✅ Fast Delivery,,2619,5 9 for grey men runner running shoe uk,G-122,1.0
+L-291,ValueMart,Nexa,Mobiles,"Nexa P7 5G Smartphone (6GB 128GB, Black) ✅ Fast Delivery",,21649,128gb 5g 6gb black p7 smartphone,G-079,1.0
+L-292,Ankur Retail,Nexa,Mobiles,"P8 5G Smartphone (8GB/256GB, Blue) [Bill + Warranty]",,18649,256gb 5g 8gb blue p8 smartphone,G-084,
+L-293,Ankur Retail,Pristine,Kitchen,QuickBoil Electric Kettle (1.8L) (Pack of 2) (Latest 2026 Model),,5489,1.8l electric kettle packtwo quickboil,G-089,1.0
+L-294,Gupta Electronics,Snuggle,Home,Bedsheet with 2 Pillow Covers Cotton Classic - Indigo | King (Latest 2026 Model),,819,2 bedsheet classic cotton covers indigo king pillow with,G-104,1.0
+L-295,TechBazaar,Shieldz,Mobile Accessories,Silicone Case Compatible with Zentro Z5,Transparent shockproof cover.,239,case compatible cover. shockproof silicone transparent with z5 zentro,G-102,
+L-296,Metro Gadgets,Clickr,Electronics,Clickr M300 Wireless Mouse (Latest 2026 Model),Black,1449,black m300 mouse wireless,G-017,1.0
+L-297,DealsHub,Trekline,Footwear,TREKLINE Trail 2 Size UK 10 Navy Running Shoes for Men,,2459,10 2 for men navy running shoe trail uk,G-123,1.0
+L-298,ShopRite Online,Trekline,Footwear,"Trekline Runner 5 Running Shoes for Men (Navy, Size UK 7) (Latest 2026 Model)",,2579,5 7 for men navy runner running shoe uk,G-120,1.0
+L-299,ShopRite Online,Kairo,Wearables,Smartwatch Kairo Fit 2 - 45mm | Black with 1 Year Warranty,,3219,2 45mm black fit smartwatch,G-030,1.0
+L-300,UrbanKart,Auralis,Audio,Auralisa Buds 3 Wireless Earbuds (Black) - Best Price,,1839,3 black buds earbuds wireless,G-002,1.0
+L-301,Sri Sai Traders,Trekline,Footwear,"TREKLINE Trail 2 Running Shoe for Men (Size UK 9, Navy) | 100% Genuine",,2669,2 9 for men navy running shoe trail uk,G-130,1.0
+L-302,HomeNeeds,Volta,Electronics,"Volta PowerGo Slim Power Bank (20000 mAh, White) with 1 Year Warranty",,1749,20000mah bank power powergo slim white,G-142,1.0
+L-303,Metro Gadgets,Snuggle,Home,Snuggle Cotton Classic Double Indigo Bedsheet with 2 Pillow Covers ✅ Fast Delivery,,909,2 bedsheet classic cotton covers double indigo pillow with,G-103,1.0
+L-304,MegaDeals India,Auralis,Audio,Wireless Earbuds Auralis Buds 4 - White | 100% Genuine,,2049,4 buds earbuds white wireless,G-004,1.0
+L-305,UrbanKart,Nexa,Mobiles,Nexa Note 11 8gb + 256gb Ocean Blue 5G Smartphone - Refurbished | 100% Genuine,,15069,11 256gb 5g 8gb blue note refurbished smartphone,G-081,1.0
+L-306,Sri Sai Traders,Volta,Electronics,"Volta PowerGo Slim Power Bank (White, 20000mAh) | Original | Sealed Pack",,1879,20000mah bank power powergo slim white,G-142,1.0
+L-307,ShopRite Online,Snuggle,Home,"Snuggle Cotton Classic Bedsheet with 2 Pillow Covers (King, White) Combo Set of 2 ✅ Fast Delivery",,1769,2 bedsheet classic cotton covers king packtwo pillow white with,G-107,1.0
+L-308,TechBazaar,Hydra,Home,Hydraa Steel 1L Matte Black Insulated Water Bottle [Bill + Warranty],,939,1l black bottle insulated steel water,G-025,
+L-309,UrbanKart,Auralis,Audio,Auralis Buds 3 Lavender Wireless Earbuds,,1919,3 buds earbuds lavender wireless,G-005,1.0
+L-310,ShopRite Online,Nexa,Mobiles,"P7 Pro 5G Smartphone (6GB/128GB, Midnight Black) (Latest 2026 Model)",,28979,128gb 5g 6gb black p7 pro smartphone,G-066,1.0
+L-311,TechBazaar,Nexa,Mobiles,Nexa P7 5G Smartphone,Black; 6GB/128GB,19449,128gb 5g 6gb black p7 smartphone,G-079,1.0
+L-312,MegaDeals India,Nexa,Mobiles,"Nexa Note 11 Pro 5G Smartphone (6GB RAM, 128GB Storage, Silver) | 100% Genuine",,25789,11 128gb 5g 6gb note pro silver smartphone,G-083,1.0
+L-313,UrbanKart,Kairo,Wearables,Kairo Band 5 Black Fitness Band (Latest 2026 Model),,3149,5 band band black fitness,G-038,1.0
+L-314,PrimeStore,Volta,Electronics,Volta PowerGo Power Bank - Best Price,10000 mAh; White,1459,10000mah bank power powergo white,G-145,1.0
+L-315,Ankur Retail,Pristine,Kitchen,Pristine Mixie Lite Mixer Grinder 3 Jars | 100% Genuine,750 Watt,3949,3 750w grinder jars lite mixer mixie,G-091,1.0
+L-316,QuickShip,Zentro,Mobiles,"Zentro Z6 Smartphone (6GB 128GB, Green) with 1 Year Warranty",,21909,128gb 6gb green smartphone z6,G-157,1.0
+L-317,ValueMart,Zentro,Mobiles,Zentro Z5s 4GB/64GB Light Blue Smartphone | Original | Sealed Pack,,17359,4gb 64gb blue smartphone z5s,G-162,1.0
+L-318,MegaDeals India,Volta,Electronics,"Volta PowerGo Power Bank (Black, 20000mAh)",,1789,20000mah bank black power powergo,G-144,1.0
+L-319,Sri Sai Traders,Nexa,Mobiles,5G Smartphoen NEXA P7 - 8GB/256GB | Ocean Blue with 1 Year Warranty,,18989,256gb 5g 8gb blue p7 smartphone,G-070,1.0
+L-320,Ankur Retail,Lumio,Electronics,Lumio SmartBulb WiFi LED Bulb (9W) | 100% Genuine,,1559,9w bulb led smartbulb wifi,G-047,1.0
+L-321,StepUp Footwear,Nexa,Mobiles,Nexa P7 Pro 5G Smartphone (Latest 2026 Model),"Blue; 6GB RAM, 128GB Storage",28129,128gb 5g 6gb blue p7 pro smartphone,G-085,
+L-322,QuickShip,Trekline,Footwear,Trekline Trail 2 Running Shoes for Men | 100% Genuine,Grey; UK 8,2639,2 8 for grey men running shoe trail uk,G-131,1.0
+L-323,PrimeStore,Clickr,Electronics,M200 Wireless Mouse [Bill + Warranty],Grey,1509,grey m200 mouse wireless,G-019,1.0
+L-324,Sri Sai Traders,Nexa,Mobiles,Nexa Note 11 Pro Midnight Black 8GB 256GB 5G Smartphone ✅ Fast Delivery,,30709,11 256gb 5g 8gb black note pro smartphone,G-075,1.0
+L-325,Ankur Retail,Nexa,Mobiles,"Nexaa P8 5G Smartphone (Silver, 8gb + 256gb) - Best Price",,19689,256gb 5g 8gb p8 silver smartphone,G-065,1.0
+L-326,Gupta Electronics,Zentro,Mobiles,Zentro Z6 Smartphone | 100% Genuine,Mint Green; 6GB/128GB,20539,128gb 6gb green smartphone z6,G-157,1.0
+L-327,QuickShip,Trekline,Bags,Trekline Voyager 45 Maroon Laptop Backpack (Latest 2026 Model),,1639,45 backpack laptop maroon voyager,G-112,1.0
+L-328,Gupta Electronics,Nexa,Mobiles,Nexa Note 11 5G Smartphone - Best Price,Black; 6GB 128GB,20139,11 128gb 5g 6gb black note smartphone,G-074,1.0
+L-329,TechBazaar,Trekline,Footwear,Trekline Runner 4 Running Shoes for Men,Grey; UK 7,2709,4 7 for grey men runner running shoe uk,G-121,1.0
+L-330,Metro Gadgets,Trekline,Bags,Trekline Voyager 35 Laptop Backpack,Black,1789,35 backpack black laptop voyager,G-113,1.0
+L-331,Metro Gadgets,Trekline,Footwear,"Treklinea Trail 2 Running Shoes for Men (Grey, Size UK 10)",,2599,10 2 for grey men running shoe trail uk,G-136,1.0
+L-332,QuickShip,Nexa,Mobiles,Note 11 Pro Blue 8gb + 256gb 5G Smartphone,,28739,11 256gb 5g 8gb blue note pro smartphone,G-071,1.0
+L-333,TechBazaar,Zest,Kitchen,Zest Crisp 6L White Air Fryer,,2979,6l air crisp fryer white,G-169,1.0
+L-334,DealsHub,Auralis,Audio,Auralis Buds 3 Wireless Earbuds | 100% Genuine,White,1929,3 buds earbuds white wireless,G-015,1.0
+L-335,ShopRite Online,Nexa,Mobiles,"Nexa P8 5G Smartphone (8gb + 256gb, Black)",,21529,256gb 5g 8gb black p8 smartphone,G-053,1.0
+L-336,PrimeStore,Pristine,Kitchen,Mixie Pro Mixer Grinder 3 Jars [Bill + Warranty],750 Watt,5349,3 750w grinder jars mixer mixie pro,G-090,1.0
+L-337,MegaDeals India,Lumio,Electronics,"SmartBulb 12 Watt WiFi LED Bulb - asli product, sealed",,1379,12w bulb led smartbulb wifi,G-046,1.0
+L-338,Sri Sai Traders,Trekline,Footwear,TREKLINE Runner 5 Running Shoes for Men,Navy; UK 7,2299,5 7 for men navy runner running shoe uk,G-120,1.0
+L-339,ShopRite Online,Pristine,Kitchen,Pristine QuickBoil 1.8L Electric Kettle Combo Set of 2 ✅ Fast Delivery,,5039,1.8l electric kettle packtwo quickboil,G-089,1.0
+L-340,TechBazaar,Trekline,Footwear,"Trekline Runner 4 Running Shoes for Men (Size UK 8, Navy) - Best Price",,2309,4 8 for men navy runner running shoe uk,G-135,1.0
+L-341,HomeNeeds,Auralis,Audio,Auralis Bass 500 Bluetooth Headphones (Red) [Bill + Warranty],,1859,500 bass bluetooth headphones red,G-010,1.0
+L-342,StepUp Footwear,Nexa,Mobiles,"5G Smartphoen NEXA Note 11 Pro - 6GB RAM, 128GB Storage | Silver with 1 Year Warranty",,27139,11 128gb 5g 6gb note pro silver smartphone,G-083,1.0
+L-343,HomeNeeds,Nexa,Mobiles,5G Smartphone Note 11 - 8GB 256GB | Midnight Black | 100% Genuine,,20349,11 256gb 5g 8gb black note smartphone,G-080,1.0
+L-344,Metro Gadgets,Nexa,Mobiles,Nexa P7 Pro 8gb + 256gb Ocean Blue 5G Smartphone - Refurbished (Latest 2026 Model),,20269,256gb 5g 8gb blue p7 pro refurbished smartphone,G-076,1.0
+L-345,QuickShip,Kairo,Wearables,Fit 2 Smartwatch | 100% Genuine,Black; 45mm,3779,2 45mm black fit smartwatch,G-030,1.0
+L-346,UrbanKart,Trekline,Footwear,TREKLINE Runner 4 Running Shoes for Men | 100% Genuine,Size UK 7; Grey,2409,4 7 for grey men runner running shoe uk,G-121,1.0
+L-347,DealsHub,Trekline,Footwear,Trekline Trail 2 Navy UK 9 Running Shoes for Men,,2499,2 9 for men navy running shoe trail uk,G-130,1.0
+L-348,ValueMart,Volta,Electronics,"PowerGo Power Bank (20000mAh, Black) (Latest 2026 Model)",,1899,20000mah bank black power powergo,G-144,1.0
+L-349,HomeNeeds,Nexa,Mobiles,Nexa Note 11 5G Smartphone - Refurbished,Blue; 8GB 256GB,15149,11 256gb 5g 8gb blue note refurbished smartphone,G-081,1.0
+L-350,HomeNeeds,Volta,Electronics,"PowerGo Slim Power Bank (Black, 20000 mAh) with 1 Year Warranty",,1729,20000mah bank black power powergo slim,G-140,1.0
+L-351,ValueMart,Trekline,Footwear,Trekline Runner 5 Running Shoes for Men | 100% Genuine,Size UK 7; Navy,2649,5 7 for men navy runner running shoe uk,G-120,1.0
+L-352,TechBazaar,Snuggle,Home,Snuggle Cotton Classic Double Grey Bedsheet with 2 Pillow Covers ✅ Fast Delivery,,859,2 bedsheet classic cotton covers double grey pillow with,G-108,1.0
+L-353,PrimeStore,Nexa,Mobiles,Nexa Note 11 5G Smartphone [Bill + Warranty],"Silver; 8GB RAM, 256GB Storage",19279,11 256gb 5g 8gb note silver smartphone,G-056,1.0
+L-354,StepUp Footwear,Zentro,Mobiles,"Zentro Z5 Smartphone - asli product, sealed",6GB 128GB; Graphite,19589,128gb 6gb graphite smartphone z5,G-151,1.0
+L-355,ShopRite Online,Kairo,Wearables,Smartwatch Kairo Fit 2 Max - 41mm | Pink Gold (Latest 2026 Model),,4669,2 41mm fit gold max pink smartwatch,G-040,
+L-356,Sri Sai Traders,Volta,Electronics,"Pack of 2 - Volta PowerGo Slim Power Bank (10000 mAh, White)",,2499,10000mah bank packtwo power powergo slim white,G-148,1.0
+L-357,StepUp Footwear,Clickr,Electronics,Clickr M200 Wireless Mouse (Grey) | 100% Genuine,,1499,grey m200 mouse wireless,G-019,1.0
+L-358,DealsHub,Pristine,Kitchen,Induction Cooktop Pristine InduCook - 1600W (Latest 2026 Model),,2889,1600w cooktop inducook induction,G-092,1.0
+L-359,ShopRite Online,Lumio,Electronics,"Lumio Vision 32 LED TV - asli product, sealed",,1369,32 led tv vision,G-049,1.0
+L-360,UrbanKart,Nexa,Mobiles,5G Smartphone NEXA Note 11 - 6GB/128GB | Black | Original | Sealed Pack,,19499,11 128gb 5g 6gb black note smartphone,G-074,1.0
+L-361,Metro Gadgets,Snuggle,Home,"Snuggle Cotton Classic Bedsheet with 2 Pillow Covers (Indigo, King) [Bill + Warranty]",,939,2 bedsheet classic cotton covers indigo king pillow with,G-104,1.0
+L-362,StepUp Footwear,Shieldz,Mobile Accessories,Silicone Case Compatible with Nexa P7,Transparent shockproof cover.,259,case compatible cover. nexa p7 shockproof silicone transparent with,G-100,1.0
+L-363,Gupta Electronics,Clickr,Electronics,"Clickr M200 Grey Wireless Mouse - asli product, sealed",,1419,grey m200 mouse wireless,G-019,1.0
+L-364,Gupta Electronics,Trekline,Footwear,Running Shoe for Men Trekline Trail 2 - Grey | Size UK 10 | Original | Sealed Pack,,2369,10 2 for grey men running shoe trail uk,G-136,1.0
+L-365,Metro Gadgets,Shieldz,Mobile Accessories,Silicone Case Compatible with Nexa P7,Transparent shockproof cover.,239,case compatible cover. nexa p7 shockproof silicone transparent with,G-100,1.0
+L-366,PrimeStore,Nexa,Mobiles,5G Smartphone Note 11 Pro - 6gb + 128gb | Silver,,24939,11 128gb 5g 6gb note pro silver smartphone,G-083,1.0
+L-367,PrimeStore,Snuggle,Home,Bedsheet with 2 Pillow Covers SNUGGLE Cotton Classic - White | Double with 1 Year Warranty,,919,2 bedsheet classic cotton covers double pillow white with,G-105,1.0
+L-368,ValueMart,Nexa,Mobiles,NEXA Note 11 5G Smartphone,"8GB RAM, 256GB Storage; Silver",20259,11 256gb 5g 8gb note silver smartphone,G-056,1.0
+L-369,Sri Sai Traders,Kairo,Wearables,KAIRO Fit 2 45mm Pink Gold Smartwatch ✅ Fast Delivery,,3369,2 45mm fit gold pink smartwatch,G-029,1.0
+L-370,QuickShip,Nexa,Mobiles,"Nexaa Note 11 5G Smartphone (Silver, 6GB RAM, 128GB Storage) [Bill + Warranty]",,21949,11 128gb 5g 6gb note silver smartphone,G-086,
+L-371,Sri Sai Traders,Trekline,Footwear,"Trekline Runner 5 Running Shoes for Men (Grey, Size UK 7) - asli product, sealed",,2649,5 7 for grey men runner running shoe uk,G-128,1.0
+L-372,QuickShip,Volta,Electronics,"PowerGo Power Bank (Black, 10000mAh) | 100% Genuine",,1629,10000mah bank black power powergo,G-147,1.0
+L-373,QuickShip,Pristine,Kitchen,Pristine Mixie Pro 500 Watt Mixer Grinder 3 Jars,,4189,3 500w grinder jars mixer mixie pro,G-095,1.0
+L-374,ShopRite Online,Zentro,Mobiles,Smartphoen Zentro Z5s - 6gb + 128gb | Graphite,,19949,128gb 6gb graphite smartphone z5s,G-166,1.0
+L-375,UrbanKart,Zentro,Mobiles,"Zentro Z5s Smartphone (6GB/128GB, Graphite) ✅ Fast Delivery",,19569,128gb 6gb graphite smartphone z5s,G-166,1.0
+L-376,TechBazaar,Trekline,Footwear,"Trekline Trail 2 Running Shoe for Men (Size UK 8, Navy) (Latest 2026 Model)",,2319,2 8 for men navy running shoe trail uk,G-125,1.0
+L-377,StepUp Footwear,Volta,Electronics,"Pack of 2 - PowerGo Power Bank (White, 20000mAh) - asli product, sealed",,3459,20000mah bank packtwo power powergo white,G-150,1.0
+L-378,HomeNeeds,Zentro,Mobiles,"Zentro Z5s Green 6GB RAM, 128GB Storage Smartphone - asli product, sealed",,20749,128gb 6gb green smartphone z5s,G-155,1.0
+L-379,ValueMart,Pristine,Kitchen,Pristinea QuickBoil Steel 1.8L Electric Kettle,,3019,1.8l electric kettle quickboil steel,G-096,
+L-380,DealsHub,Zentro,Mobiles,"Z5 Smartphone (Green, 4GB 64GB) | Original | Sealed Pack",,16309,4gb 64gb green smartphone z5,G-167,1.0
+L-381,PrimeStore,Nexa,Mobiles,"Nexa Note 11 Pro 8GB 256GB Ocean Blue 5G Smartphoen - Refurbished - asli product, sealed",,17739,11 256gb 5g 8gb blue note pro refurbished smartphone,G-087,
+L-382,PrimeStore,Auralis,Audio,Buds 3 Black Wireless Earbuds [Bill + Warranty],,2099,3 black buds earbuds wireless,G-002,1.0
+L-383,UrbanKart,Nexa,Mobiles,"P7 5G Smartphone (Black, 8gb + 256gb) | Original | Sealed Pack",,18719,256gb 5g 8gb black p7 smartphone,G-060,1.0
+L-384,Ankur Retail,Snuggle,Home,"Snuggle Cotton Classic Bedsheet with 2 Pillow Covers (King, Grey) | Original | Sealed Pack",,879,2 bedsheet classic cotton covers grey king pillow with,G-106,1.0
+L-385,ValueMart,Nexa,Mobiles,"Nexa Note 11 Pro 5G Smartphone (Midnight Black, 8GB/256GB) - Refurbished with 1 Year Warranty",,19229,11 256gb 5g 8gb black note pro refurbished smartphone,G-069,1.0
+L-386,TechBazaar,Volta,Electronics,"Volta PowerGo Power Bank (White, 10000mAh) with 1 Year Warranty",,1609,10000mah bank power powergo white,G-145,1.0
+L-387,UrbanKart,Hydra,Home,Hydra Steel 750ml Silver Insulated Water Bottle | 100% Genuine,,899,750ml bottle insulated silver steel water,G-020,1.0
+L-388,DealsHub,Nexa,Mobiles,5G Smartphone NEXA P7 - 6GB/128GB | Blue with 1 Year Warranty,,19309,128gb 5g 6gb blue p7 smartphone,G-073,1.0
+L-389,UrbanKart,Nexa,Mobiles,Nexa Note 11 5G Smartphone - Best Price,8GB/256GB; Silver,19299,11 256gb 5g 8gb note silver smartphone,G-056,1.0
+L-390,Sri Sai Traders,Pristine,Kitchen,InduCook 2000 Watt Induction Cooktop [Bill + Warranty],,2909,2000w cooktop inducook induction,G-097,
+L-391,TechBazaar,Nexa,Mobiles,"P7 Pro 5G Smartphoen (Blue, 8gb + 256gb) ✅ Fast Delivery",,30079,256gb 5g 8gb blue p7 pro smartphone,G-077,1.0
+L-392,Gupta Electronics,Kairo,Wearables,"KAIRO Fit 2 Smartwatch (45mm, Black)",,3759,2 45mm black fit smartwatch,G-030,1.0
+L-393,ValueMart,Snuggle,Home,"Snuggle Cotton Classic Bedsheet with 2 Pillow Covers (Grey, Double) ✅ Fast Delivery",,929,2 bedsheet classic cotton covers double grey pillow with,G-108,1.0
+L-394,Gupta Electronics,Pristine,Kitchen,PRISTINE QuickBoil Electric Kettle [Bill + Warranty],1.8L,2919,1.8l electric kettle quickboil,G-098,
+L-395,PrimeStore,Zentro,Mobiles,"Zentro Z6 Smartphoen (4GB 64GB, Green) | Original | Sealed Pack",,17589,4gb 64gb green smartphone z6,G-165,1.0
+L-396,Gupta Electronics,Trekline,Bags,Voyager 45 Laptop Backpack (Olive) [Bill + Warranty],,1949,45 backpack laptop olive voyager,G-110,1.0
+L-397,HomeNeeds,Kairo,Wearables,Fit 2 Smartwatch (Latest 2026 Model),Pink Gold; 45mm,3699,2 45mm fit gold pink smartwatch,G-029,1.0
+L-398,MegaDeals India,Trekline,Footwear,Running Shoes for Men Trekline Trail 2 - UK 8 | Navy,,2469,2 8 for men navy running shoe trail uk,G-125,1.0
+L-399,Ankur Retail,Trekline,Footwear,"Trekline Trail 2 Running Shoes for Men (Size UK 7, Navy)",,2339,2 7 for men navy running shoe trail uk,G-137,
+L-400,ShopRite Online,Nexa,Mobiles,"Nexa P8 5G Smartphone (Ocean Blue, 6GB RAM, 128GB Storage) - Best Price",,18749,128gb 5g 6gb blue p8 smartphone,G-082,1.0
+L-401,MegaDeals India,Nexa,Mobiles,(Renewed) Nexa P8 5G Smartphone,"8GB RAM, 256GB Storage; Black",12939,256gb 5g 8gb black p8 refurbished smartphone,G-054,1.0
+L-402,HomeNeeds,Trekline,Footwear,"TREKLINE Runner 5 Running Shoes for Men (UK 8, Navy) with 1 Year Warranty",,2449,5 8 for men navy runner running shoe uk,G-138,
+L-403,Ankur Retail,Nexa,Mobiles,"Nexa Note 11 5G Smartphone (6GB/128GB, Ocean Blue) | 100% Genuine",,19359,11 128gb 5g 6gb blue note smartphone,G-067,1.0
+L-404,StepUp Footwear,Kairo,Wearables,Fitness Band Kairo Band 5 - Black,,3829,5 band band black fitness,G-038,1.0
+L-405,TechBazaar,Nexa,Mobiles,"5G Smartphone Nexaa Note 11 - 8GB 256GB | Ocean Blue Certified Renewed - asli product, sealed",,14169,11 256gb 5g 8gb blue note refurbished smartphone,G-081,1.0
+L-406,UrbanKart,Trekline,Footwear,Running Shoes for Men Trekline Trail 2 - UK 8 | Grey | 100% Genuine,,2669,2 8 for grey men running shoe trail uk,G-131,1.0
+L-407,QuickShip,Trekline,Footwear,Running Shoes for Men TREKLINE Runner 4 - Navy | UK 8 [Bill + Warranty],,2699,4 8 for men navy runner running shoe uk,G-135,1.0
+L-408,Gupta Electronics,Snuggle,Home,Bedsheet with 2 Pillow Covers Cotton Classic - White | King Combo Set of 2 - Best Price,,1719,2 bedsheet classic cotton covers king packtwo pillow white with,G-107,1.0
+L-409,ValueMart,Trekline,Footwear,"Treklinea Trail 2 Running Shoes for Men - asli product, sealed",Grey; UK 7,2629,2 7 for grey men running shoe trail uk,G-126,1.0
+L-410,Ankur Retail,Nexa,Mobiles,"Nexa P7 Pro 5G Smartphone (Blue, 8GB 256GB) | 100% Genuine",,26949,256gb 5g 8gb blue p7 pro smartphone,G-077,1.0
+L-411,StepUp Footwear,Pristine,Kitchen,"Mixer Grinder 3 Jars Pristine Mixie Lite - 500 Watt - asli product, sealed",,3029,3 500w grinder jars lite mixer mixie,G-099,1.0
+L-412,HomeNeeds,Nexa,Mobiles,5G Smartphone Nexa P7 - 6GB/128GB | Midnight Black [Bill + Warranty],,18699,128gb 5g 6gb black p7 smartphone,G-079,1.0
+L-413,UrbanKart,Snuggle,Home,"Snuggle Cotton Classic Bedsheet with 2 Pillow Covers - asli product, sealed",White; King,829,2 bedsheet classic cotton covers king pillow white with,G-109,1.0
+L-414,ValueMart,Trekline,Footwear,"Trekline Runner 4 Running Shoes for Men (Navy, Size UK 9) - asli product, sealed",,2729,4 9 for men navy runner running shoe uk,G-119,1.0
+L-415,UrbanKart,Kairo,Wearables,Kairo Fit 3 Black 41mm Smartwatch ✅ Fast Delivery,,3539,3 41mm black fit smartwatch,G-041,
+L-416,TechBazaar,Nexa,Mobiles,"Nexa Note 11 Pro 5G Smartphone (Black, 8GB RAM, 256GB Storage) | 100% Genuine",,26469,11 256gb 5g 8gb black note pro smartphone,G-075,1.0
+L-417,MegaDeals India,Trekline,Footwear,Runner 5 Running Shoes for Men [Bill + Warranty],Navy; UK 10,2709,10 5 for men navy runner running shoe uk,G-139,
+L-418,HomeNeeds,Nexa,Mobiles,"NEXA P8 5G Smartphone (6GB/128GB, Silver) | 100% Genuine",,20549,128gb 5g 6gb p8 silver smartphone,G-088,
+L-419,ValueMart,Hydra,Home,Hydra Steel 750ml Insulated Water Bottle (Black) | 100% Genuine,,909,750ml black bottle insulated steel water,G-026,1.0
+L-420,HomeNeeds,Volta,Electronics,"Pack of 2 - Volta PowerGo Power Bank (20000mAh, White) - Best Price",,3399,20000mah bank packtwo power powergo white,G-150,1.0
+L-421,Sri Sai Traders,Volta,Electronics,Volta PowerGo Power Bank [Bill + Warranty],White; 20000mAh,1819,20000mah bank power powergo white,G-149,1.0
+L-422,QuickShip,Snuggle,Home,"SNUGGLE Cotton Classic Bedsheet with 2 Pillow Covers (Double, Grey) with 1 Year Warranty",,929,2 bedsheet classic cotton covers double grey pillow with,G-108,1.0
+L-423,PrimeStore,Volta,Electronics,Power Bank Voltaa PowerGo Slim - 20000mAh | Black (Pack of 2),,3429,20000mah bank black packtwo power powergo slim,G-146,1.0
+L-424,StepUp Footwear,Zentro,Mobiles,Smartphone Zentroa Z6 - 4gb + 64gb | Green | Original | Sealed Pack,,16579,4gb 64gb green smartphone z6,G-165,1.0
+L-425,Ankur Retail,Trekline,Bags,Trekline Voyager 45 Olive Laptop Backpack,,1939,45 backpack laptop olive voyager,G-110,1.0
+L-426,ShopRite Online,Auralis,Audio,"Auralisa Buds 3 Wireless Earbuds - asli product, sealed",Black,1919,3 black buds earbuds wireless,G-002,1.0
+L-427,HomeNeeds,Nexa,Mobiles,Nexa Note 11 Pro 5G Smartphone - Best Price,Silver; 6GB 128GB,27399,11 128gb 5g 6gb note pro silver smartphone,G-083,1.0
+L-428,Sri Sai Traders,Pristine,Kitchen,Electric Kettle Pristine QuickBoil - 1.2L,,3079,1.2l electric kettle quickboil,G-094,1.0
+L-429,QuickShip,Kairo,Wearables,"KAIRO Fit 2 Black 41mm Smartwatch - asli product, sealed",,3619,2 41mm black fit smartwatch,G-042,
+L-430,TechBazaar,Nexa,Mobiles,NEXA P7 Pro 6GB 128GB Silver 5G Smartphoen - Best Price,,27369,128gb 5g 6gb p7 pro silver smartphone,G-058,1.0
+L-431,QuickShip,Pristine,Kitchen,Pristine Mixie Lite Mixer Grinder 3 Jars (500W) (Latest 2026 Model),,2739,3 500w grinder jars lite mixer mixie,G-099,1.0
+L-432,MegaDeals India,Zentro,Mobiles,Zentro Z5s Mint Green 6GB 128GB Smartphone | Original | Sealed Pack,,20159,128gb 6gb green smartphone z5s,G-155,1.0
+L-433,MegaDeals India,Pristine,Kitchen,Mixie Lite Mixer Grinder 3 Jars [Bill + Warranty],750W,3459,3 750w grinder jars lite mixer mixie,G-091,1.0
+L-434,Metro Gadgets,Zest,Kitchen,"ZEST Crisp Air Fryer (White, 4L) - asli product, sealed",,2709,4l air crisp fryer white,G-172,
+L-435,TechBazaar,Auralis,Audio,Bluetooth Headphones Auralis Bass 500 - Red with 1 Year Warranty,,2109,500 bass bluetooth headphones red,G-010,1.0
+L-436,HomeNeeds,Volta,Electronics,Power Bank VOLTA PowerGo Slim - White | 10000mAh (Pack of 2) | 100% Genuine,,2789,10000mah bank packtwo power powergo slim white,G-148,1.0
+L-437,TechBazaar,Hydra,Home,Insulated Water Bottle Hydraa Steel 750ml - Silver [Bill + Warranty],,869,750ml bottle insulated silver steel water,G-020,1.0
+L-438,Ankur Retail,Zentro,Mobiles,ZENTRO Z5s Mint Green 4GB 64GB Smartphone [Bill + Warranty],,14649,4gb 64gb green smartphone z5s,G-168,
+L-439,MegaDeals India,Nexa,Mobiles,Nexa Note 11 Ocean Blue 8GB 256GB 5G Smartphone - Refurbished ✅ Fast Delivery,,14389,11 256gb 5g 8gb blue note refurbished smartphone,G-081,1.0
+L-440,Ankur Retail,Snuggle,Home,Snugglea Cotton Classic Bedsheet with 2 Pillow Covers | Original | Sealed Pack,King; White,959,2 bedsheet classic cotton covers king pillow white with,G-109,1.0
+L-441,StepUp Footwear,Nexa,Mobiles,5G Smartphone Nexa P7 - Ocean Blue | 8gb + 256gb ✅ Fast Delivery,,20349,256gb 5g 8gb blue p7 smartphone,G-070,1.0
+L-442,HomeNeeds,Trekline,Footwear,"TREKLINE Runner 5 Running Shoes for Men (Grey, Size UK 7) | 100% Genuine",,2599,5 7 for grey men runner running shoe uk,G-128,1.0
+L-443,QuickShip,Zentro,Mobiles,Smartphoen Zentro Z5 - Mint Green | 4gb + 64gb - Best Price,,14509,4gb 64gb green smartphone z5,G-167,1.0
+L-444,ValueMart,Lumio,Electronics,Pack of 2 - WiFi LED Bulb Lumio SmartBulb - 9 Watt ✅ Fast Delivery,,2469,9w bulb led packtwo smartbulb wifi,G-050,1.0
+L-445,Gupta Electronics,Volta,Electronics,"Voltaa PowerGo Power Bank (White, 10000 mAh) (Latest 2026 Model)",,1529,10000mah bank power powergo white,G-145,1.0
+L-446,UrbanKart,Trekline,Footwear,TREKLINE Runner 5 Running Shoe for Men,Navy; Size UK 9,2309,5 9 for men navy runner running shoe uk,G-129,1.0
+L-447,Ankur Retail,Pristine,Kitchen,Pristine Mixie Lite 500W Mixer Grinder 3 Jars | 100% Genuine,,3029,3 500w grinder jars lite mixer mixie,G-099,1.0
+L-448,PrimeStore,Snuggle,Home,Snuggle Cotton Classic King White Bedsheet with 2 Pillow Covers ✅ Fast Delivery,,899,2 bedsheet classic cotton covers king pillow white with,G-109,1.0
+L-449,StepUp Footwear,Pristine,Kitchen,Pristine Mixie Lite Mixer Grinder 3 Jars [Bill + Warranty],750 Watt,3889,3 750w grinder jars lite mixer mixie,G-091,1.0
+L-450,Sri Sai Traders,Lumio,Electronics,Lumio SmartBulb WiFi LED Bulb (12 Watt),,1539,12w bulb led smartbulb wifi,G-046,1.0
+L-451,StepUp Footwear,Zentro,Mobiles,Z6 4gb + 64gb Graphite Smartphone | 100% Genuine,,16069,4gb 64gb graphite smartphone z6,G-159,1.0
+L-452,QuickShip,Nexa,Mobiles,(Renewed) Nexa P8 5G Smartphone [Bill + Warranty],6GB 128GB; Blue,13659,128gb 5g 6gb blue p8 refurbished smartphone,G-063,1.0
+L-453,PrimeStore,Auralis,Audio,Auralis Buds 4 Wireless Earbuds (White) with 1 Year Warranty,,1979,4 buds earbuds white wireless,G-004,1.0
+L-454,Ankur Retail,Nexa,Mobiles,5G Smartphone Nexa P7 - 8GB/256GB | Blue ✅ Fast Delivery,,20799,256gb 5g 8gb blue p7 smartphone,G-070,1.0
+L-455,QuickShip,Volta,Electronics,"Voltaa PowerGo Power Bank (20000 mAh, White)",,2029,20000mah bank power powergo white,G-149,1.0
+L-456,ValueMart,Volta,Electronics,"Volta PowerGo Slim Power Bank (Black, 20000 mAh) with 1 Year Warranty",,1929,20000mah bank black power powergo slim,G-140,1.0
+L-457,MegaDeals India,Trekline,Bags,Trekline Voyager 45 Laptop Backpack (Olive) - Best Price,,1809,45 backpack laptop olive voyager,G-110,1.0
+L-458,StepUp Footwear,Volta,Electronics,"Volta PowerGo Power Bank (20000mAh, Black)",,1709,20000mah bank black power powergo,G-144,1.0
+L-459,UrbanKart,Auralis,Audio,AURALIS Buds 3 Wireless Earbuds,White,2109,3 buds earbuds white wireless,G-015,1.0
+L-460,ValueMart,Hydra,Home,HYDRA Steel 750ml Insulated Water Bottle Combo Set of 2 | Original | Sealed Pack,Silver,1529,750ml bottle insulated packtwo silver steel water,G-021,1.0
+L-461,QuickShip,Trekline,Footwear,"Trekline Runner 5 Running Shoes for Men (Navy, Size UK 9)",,2729,5 9 for men navy runner running shoe uk,G-129,1.0
+L-462,UrbanKart,Volta,Electronics,PowerGo Slim Power Bank,Black; 10000 mAh,1589,10000mah bank black power powergo slim,G-143,1.0
+L-463,UrbanKart,Kairo,Wearables,"KAIRO Fit 2 Smartwatch (Pink Gold, 45mm) | 100% Genuine",,3589,2 45mm fit gold pink smartwatch,G-029,1.0
+L-464,Metro Gadgets,Volta,Electronics,"PowerGo Slim Power Bank (White, 20000mAh) (Latest 2026 Model)",,1699,20000mah bank power powergo slim white,G-142,1.0
+L-465,Metro Gadgets,Zentro,Mobiles,"ZENTRO Z5s Smartphone (Graphite, 6GB/128GB) with 1 Year Warranty",,20309,128gb 6gb graphite smartphone z5s,G-166,1.0
+L-466,Ankur Retail,Nexa,Mobiles,Nexaa Note 11 Pro 5G Smartphoen - Best Price,6GB/128GB; Black,27109,11 128gb 5g 6gb black note pro smartphone,G-055,1.0
+L-467,MegaDeals India,Auralis,Audio,Auralisa Buds 4 Wireless Earbuds (Lavender),,2039,4 buds earbuds lavender wireless,G-001,1.0
+L-468,Metro Gadgets,Hydra,Home,Hydra Steel 750ml Insulated Water Bottle (Matte Black) [Bill + Warranty],,929,750ml black bottle insulated steel water,G-026,1.0
+L-469,QuickShip,Nexa,Mobiles,"Nexa Note 11 Pro 5G Smartphone (6gb + 128gb, Silver) with 1 Year Warranty",,26019,11 128gb 5g 6gb note pro silver smartphone,G-083,1.0
+L-470,Metro Gadgets,Kairo,Wearables,Kairo Band 5 Fitness Band with 1 Year Warranty,Pink,3629,5 band band fitness pink,G-027,1.0
+L-471,Ankur Retail,Kairo,Wearables,"KAIRO Band 5 Fitness Band (Pink) - asli product, sealed",,3629,5 band band fitness pink,G-027,1.0
+L-472,ShopRite Online,Zentro,Mobiles,"Z5 Smartphone (4GB 64GB, Graphite) (Latest 2026 Model)",,14869,4gb 64gb graphite smartphone z5,G-161,1.0
+L-473,MegaDeals India,Nexa,Mobiles,Nexa P7 6gb + 128gb Black 5G Smartphone [Bill + Warranty],,18239,128gb 5g 6gb black p7 smartphone,G-079,1.0
+L-474,StepUp Footwear,Kairo,Wearables,Kairo Fit 2 Smartwatch,Rose Gold; 41mm,3519,2 41mm fit gold rose smartwatch,G-043,
+L-475,TechBazaar,Nexa,Mobiles,"NEXA P8 5G Smartphone (Blue, 6gb + 128gb) Certified Renewed | Original | Sealed Pack",,14559,128gb 5g 6gb blue p8 refurbished smartphone,G-063,1.0
+L-476,Metro Gadgets,Volta,Electronics,"PowerGo Slim Power Bank (Black, 10000 mAh) | Original | Sealed Pack",,1589,10000mah bank black power powergo slim,G-143,1.0
+L-477,PrimeStore,Zentro,Mobiles,Smartphone Z5 - Graphite | 6GB 128GB - Best Price,,19529,128gb 6gb graphite smartphone z5,G-151,1.0
+L-478,ShopRite Online,Zentro,Mobiles,"Zentro Z6 Smartphone (Light Blue, 6GB 128GB) - asli product, sealed",,20399,128gb 6gb blue smartphone z6,G-152,1.0
+L-479,QuickShip,Kairo,Wearables,"Kairo Fit 2 Smartwatch (41mm, Pink Gold)",,3269,2 41mm fit gold pink smartwatch,G-044,
+L-480,PrimeStore,Kairo,Wearables,"(Renewed) Kairo Fit 3 Smartwatch (Pink Gold, 41mm) - asli product, sealed",,2649,3 41mm fit gold pink refurbished smartwatch,G-034,1.0
+L-481,ValueMart,Volta,Electronics,Volta PowerGo Power Bank,White; 10000 mAh,1359,10000mah bank power powergo white,G-145,1.0
+L-482,Sri Sai Traders,Auralis,Audio,AURALIS Buds 3 Wireless Earbuds (White) - Best Price,,2159,3 buds earbuds white wireless,G-015,1.0
+L-483,ValueMart,Clickr,Electronics,Clickr M200 Black Wireless Mouse - Best Price,,1479,black m200 mouse wireless,G-018,1.0
+L-484,DealsHub,Snuggle,Home,"Snuggle Cotton Classic Bedsheet with 2 Pillow Covers (Double, White)",,849,2 bedsheet classic cotton covers double pillow white with,G-105,1.0
+L-485,MegaDeals India,Nexa,Mobiles,Nexa P7 Pro 5G Smartphoen with 1 Year Warranty,8GB/256GB; Silver,26109,256gb 5g 8gb p7 pro silver smartphone,G-064,1.0
+L-486,QuickShip,Pristine,Kitchen,Pristine InduCook 1600W Induction Cooktop with 1 Year Warranty,,2829,1600w cooktop inducook induction,G-092,1.0
+L-487,MegaDeals India,Kairo,Wearables,KAIRO Fit 3 Smartwatch with 1 Year Warranty,Pink Gold; 41mm,3709,3 41mm fit gold pink smartwatch,G-045,
+L-488,DealsHub,Zentro,Mobiles,Zentro Z5 6gb + 128gb Graphite Smartphone - Best Price,,20219,128gb 6gb graphite smartphone z5,G-151,1.0
+L-489,QuickShip,Snuggle,Home,"Snuggle Cotton Classic Bedsheet with 2 Pillow Covers (White, King) - Best Price",,869,2 bedsheet classic cotton covers king pillow white with,G-109,1.0
+L-490,MegaDeals India,Clickr,Electronics,"Clickr M200 Wireless Mouse (Black) - asli product, sealed",,1429,black m200 mouse wireless,G-018,1.0
+L-491,Ankur Retail,Auralis,Audio,AURALIS Buds 4 Wireless Earbuds,Black,2129,4 black buds earbuds wireless,G-011,1.0
+L-492,TechBazaar,Zest,Kitchen,"Zest Crisp Air Fryer (Black, 6L) with 1 Year Warranty",,3029,6l air black crisp fryer,G-171,1.0
+L-493,Gupta Electronics,Volta,Electronics,"Volta PowerGo Power Bank (White, 20000 mAh)",,1759,20000mah bank power powergo white,G-149,1.0
+L-494,Metro Gadgets,Nexa,Mobiles,"Nexa Note 11 5G Smartphone (6GB 128GB, Midnight Black) - asli product, sealed",,19339,11 128gb 5g 6gb black note smartphone,G-074,1.0
+L-495,HomeNeeds,Zentro,Mobiles,Smartphone Zentro Z5s - 6GB 128GB | Graphite | 100% Genuine,,19079,128gb 6gb graphite smartphone z5s,G-166,1.0
+L-496,ShopRite Online,Clickr,Electronics,Clickra M300 Wireless Mouse,Grey,1399,grey m300 mouse wireless,G-016,1.0
+L-497,Ankur Retail,Lumio,Electronics,LUMIO SmartBulb WiFi LED Bulb (12 Watt) ✅ Fast Delivery,,1549,12w bulb led smartbulb wifi,G-046,1.0
+L-498,QuickShip,Trekline,Bags,"Trekline Voyager 35 Laptop Backpack (Black) - asli product, sealed",,1869,35 backpack black laptop voyager,G-113,1.0
+L-499,QuickShip,Volta,Electronics,Volta PowerGo Slim Power Bank - Best Price,White; 20000 mAh,1829,20000mah bank power powergo slim white,G-142,1.0
+L-500,PrimeStore,Snuggle,Home,Snuggle Cotton Classic Bedsheet with 2 Pillow Covers (Latest 2026 Model),Grey; King,919,2 bedsheet classic cotton covers grey king pillow with,G-106,1.0
